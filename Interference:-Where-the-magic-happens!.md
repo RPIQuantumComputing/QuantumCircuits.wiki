@@ -1,4 +1,4 @@
-I am going to introduce a decently contrived problems in hopes of explaining interfence through example as exactly how to interfere is a matter of algorithm design as opposed to understanding of the architecture. 
+I am going to introduce a decently contrived problem in hopes of explaining interfence through example as exactly how to interfere is a matter of algorithm design as opposed to understanding of the architecture. 
 
 Consider the following: I am an evil man who have made a function that either spits out $0$ or $1$ in an equal ratio or spits out only one of those values all the time, i.e. the function is either "balanced" or it is "constant". Call such a function $f$. We call such given functions "oracles" as we could really care less about what that function *actually* is as much as we care about what it *does* in the fullest generality. 
 
