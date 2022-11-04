@@ -1,1 +1,1 @@
-Linear algebra is essential for quantum computing. Linear algebra is a branch of mathematics that mainly focuses on linear equations. $\begin{bmatrix} a_11 \\ a_12 \\ a_13 \end{bmatrix}$
+Linear algebra is essential for quantum computing. Linear algebra is a branch of mathematics that mainly focuses on linear equations. 
