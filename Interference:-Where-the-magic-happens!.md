@@ -24,7 +24,7 @@ Suppose $H_{n - 1}\ket{a_{1}...a_{n - 1}} = \frac{1}{2^{n/2}}\sum_{x} (-1)^{a_{1
 
 $H_{n}\frac{1}{2^{n/2}}\sum_{x} (-1)^{a_{1..n-1} \cdot x_{1..n-1}}\ket{x_{1}...x_{n-1}} \bigotimes H\frac{1}{\sqrt{2}}(-1)^{a_{n}x_{n}}\ket{x_{n}}$. 
 
-Either $a_{n} = 0$ or $a_{n} = 1$, thus the base case applies and by inductive hypothesis, $\ket{a_{1}...a_{n-1}} \bigotimes \ket{a_{n}}$ which gives $\ket{a_{1}...a_{n}}$. Thus, the inductive step has been proven. Thus, $H_{n}\ket{a_{1}...a_{n}} = \frac{1}{2^{n/2}}\sum_{x} (-1)^{a_{1..n} \cdot x_{1..n}}\ket{x_{1}...x_{n}}$ for all $n$.
+Either $a_{n} = 0$ or $a_{n} = 1$, thus the base case applies and by inductive hypothesis, $\ket{a_{1}...a_{n-1}} \bigotimes \ket{a_{n}}$ which gives $\ket{a_{1}...a_{n}}$. Thus, the inductive step has been proven. Thus, $H_{n}\ket{a_{1}...a_{n}} = \frac{1}{2^{n/2}}\sum_{x} (-1)^{a_{1..n} \cdot x_{1..n}}\ket{x_{1}...x_{n}}$ for all $n$. Now, all states are linear combination of the basis states, thus this proof generalizes to all possible inputs.
 
 With the following proof, $\ket{\psi} = \frac{1}{2^{n}} \sum_{x \in \{0, 1\}^{n}} \sum_{y \in \{0, 1\}^{n}} (-1)^{f(x)} (-1)^{\bra{x}\ket{y}} \ket{y}$.
 
