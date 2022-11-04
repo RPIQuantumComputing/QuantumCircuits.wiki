@@ -1,1 +1,1 @@
-Welcome to quantum computing! We are proud to present the quantum circuit simulator. These pages on this wiki are for beginners who lack mathematical and theoretical aspects of quantum computing. We hope these can help your journey in quantum computing.
+Welcome to quantum computing! We are proud to present the quantum circuit simulator. These pages on this wiki are for beginners who lack mathematical and theoretical aspects of quantum computing. We hope these can help your journey in quantum computing. In this series, we are going to cover algebra and complex numbers.
