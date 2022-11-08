@@ -1,0 +1,1 @@
+Matrix multiplication is essential to determine the states of qubits. Let's say you are given two different matrices $A$ and $B$, and you are told to operate multiplication. 
