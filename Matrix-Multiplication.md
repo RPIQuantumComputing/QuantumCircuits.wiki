@@ -1,1 +1,1 @@
-Matrix multiplication is essential to determine the states of qubits. Let's say you are given two different matrices $A$ and $B$, and you are told to operate multiplication. Unfortunately, it is not always possible to find $AB$. $A_{n \times m}$
+Matrix multiplication is essential to determine the states of qubits. Let's say you are given two different matrices: $A$ and $B$, and you must operate multiplication. 
