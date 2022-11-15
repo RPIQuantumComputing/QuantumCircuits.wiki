@@ -1,1 +1,0 @@
-Funadmentals of Quantum Computing
