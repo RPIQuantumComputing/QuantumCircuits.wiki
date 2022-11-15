@@ -27,8 +27,19 @@ $$ CD =
                 2&6 \\
                 4&0 \end{bmatrix} $$
 
-This time, finding $CD$ is impossible. The number of columns in matrix $C$, the first matrix, is 3, but the number of rows in matrix $D$, the second matrix, is 4. Since the numbers do not match, it is impossible to compute this matrix multiplication. As we will mention later, it is why the commutative property in matrix multiplication does not conserve (i.e., $AB \neq BA$).
+This time, finding $CD$ is impossible. The number of columns in matrix $C$, the first matrix, is 3, but the number of rows in matrix $D$, the second matrix, is 4. Since the numbers do not match, it is impossible to compute this matrix multiplication. As we will mention later, it is why the commutative property in matrix multiplication does not work (i.e., $AB \neq BA$).
 
 ## Guess the Dimension of the Outcome Matrix
 
-In step 1, we verified if the matrix multiplication is possible by checking the number of columns in the first matrix equal the number of rows in the second matrix. In layman's terms, you were checking $n$ in $A_{m \times n} B_{n \times l}$. 
+In step 1, we verified if the matrix multiplication is possible by checking whether the number of columns in the first matrix equals the number of rows in the second matrix. In easier terms, you were checking $n$ in $A_{m \times n} B_{n \times l}$, the numbers that are inside. In this step, we are going to predict the dimension of the outcome matrix. The outcome matrix must have the number of rows in the first matrix and the number of columns in the second matrix. Let's say you are given $A_{m \times n} B_{n \times l}$ again. We know the outcome matrix $C$ must be $C_{m \times l}$ because $m$ is the number of rows in matrix $A$, and $n$ is the number of columns in $B$.
+
+$$ AB = 
+\begin{bmatrix} 1&3&8 \\
+                -7&2&4 \end{bmatrix} 
+\begin{bmatrix} 1&2&-3 \\
+                -5&0&-2 \\
+                4&9&7 \end{bmatrix} =
+\begin{bmatrix} \square&\square&\square \\
+                \square&\square&\square \end{bmatrix} $$
+
+In this example. matrix $A$ has 2 rows and 3 columns, and matrix $B$ has 3 rows and 3 columns. The outcome matrix of this multiplication must have 2 rows and 3 columns because $A$ has 2 rows and $B$ has 3 columns. Now, we are going to have a deeper look at how to fill in those $\square$ in the next section.
