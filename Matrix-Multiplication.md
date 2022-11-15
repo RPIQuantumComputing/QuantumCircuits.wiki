@@ -28,3 +28,7 @@ $$ CD =
                 4&0 \end{bmatrix} $$
 
 This time, finding $CD$ is impossible. The number of columns in matrix $C$, the first matrix, is 3, but the number of rows in matrix $D$, the second matrix, is 4. Since the numbers do not match, it is impossible to compute this matrix multiplication. As we will mention later, it is why the commutative property in matrix multiplication does not conserve (i.e., $AB \neq BA$).
+
+## Guess the Dimension of the Outcome Matrix
+
+In step 1, we verified if the matrix multiplication is possible by checking the number of columns in the first matrix equal the number of rows in the second matrix. In layman's terms, you were checking $n$ in $A_{m \times n} B_{n \times l}$. 
