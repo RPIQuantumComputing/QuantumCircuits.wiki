@@ -43,3 +43,7 @@ $$ AB =
                 \square&\square&\square \end{bmatrix} $$
 
 In this example. matrix $A$ has 2 rows and 3 columns, and matrix $B$ has 3 rows and 3 columns. The outcome matrix of this multiplication must have 2 rows and 3 columns because $A$ has 2 rows and $B$ has 3 columns. Now, we are going to have a deeper look at how to fill in those $\square$ in the next section.
+
+## Dot Products & Fill In
+
+In this final step, as the subtitle name explains, we are going to fill the outcome matrix with the result of dot products. Let's say we want to fill the first row first column entry. We choose 
