@@ -54,12 +54,12 @@ $$ \begin{bmatrix} 1&3&8 \end{bmatrix}
                 4 \end{bmatrix} 
 = (1)(1) + (3)(-5) + (8)(4) = 18 $$
 
-So, we found the first-row first-column entry of $AB$.
+So, we found the first row first column entry of $AB$.
 
 $$ AB = \begin{bmatrix} 18&\square&\square \\
                         \square&\square&\square \end{bmatrix} $$
 
-More generally speaking, if you want to find the $i$th row and $j$th column of the outcome matrix, you will choose the $i$th row of the first matrix and the $j$th column from the second matrix and calculate their dot product. Let's find the second row second column of our outcome matrix. We choose the second row of the first matrix and the second column.
+More generally speaking, if you want to find the $i$ th row and $j$ th column of the outcome matrix, you will choose the $i$ th row of the first matrix and the $j$ th column from the second matrix and calculate their dot product. Let's find the second row second column of our outcome matrix. We choose the second row of the first matrix and the second column.
 
 $$ \begin{bmatrix} -7&2&4 \end{bmatrix}
 \begin{bmatrix} 2 \\
@@ -67,7 +67,20 @@ $$ \begin{bmatrix} -7&2&4 \end{bmatrix}
                 9 \end{bmatrix}
 = (-7)(2) + (2)(0) + (4)(9) = 22 $$
 
+Now we know the second row second column entry of the outcome matrix.
+
+$$ AB = \begin{bmatrix} 18&\square&\square \\
+                        \square&22&\square \end{bmatrix} $$
+
+If you continue this process to fill out the rest of the entries, you will get something like this:
+
+$$ AB = \begin{bmatrix} 18&74&47 \\
+                        -1&22&45 \end{bmatrix} $$
+
 ## Useful Matrix Multiplication Properties
 
 * $AB \neq BA$ (Commutative property does not hold.)
-* 
+* $A(B+C) = AB + AC$, $(B+C)A = BA + CA$ (Distributive Property)
+* $(AB)C = A(BC)$ (Associative Property)
+* $IA = A$, $AI = A$ (Identity Property)
+* $[0]A = [0]$, $A[0] = [0]$ (Zero Property)
