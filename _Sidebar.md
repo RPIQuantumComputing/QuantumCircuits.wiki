@@ -1,7 +1,7 @@
 ## Introduction to the Mathematics of Quantum Computing
 ### [Introduction to Linear Algebra](https://github.com/dylansheils/QuantumCircuits/wiki/Introduction-to-Linear-Algebra)
 ### [Matrix Multiplication](https://github.com/dylansheils/QuantumCircuits/wiki/Matrix-Multiplication)
-### [Linear Operation and Linear Transformation]
+### [Linear Operation and Linear Transformation](https://github.com/dylansheils/QuantumCircuits/wiki/Linear-Operators-and-Linear-Transformation)
 
 ## Ideas of Quantum Computing
 ### [What is a qubit?](https://github.com/dylansheils/QuantumCircuits/wiki/What-is-a-qubit%3F)
