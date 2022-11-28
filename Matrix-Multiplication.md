@@ -20,12 +20,12 @@ $$ AB =
 In this example, $A$ is a $2 \times 3$ matrix, and $B$ is a $3 \times 3$ matrix. You can immediately know finding $AB$ is possible because the number of columns in matrix $A$ (3) matches the number of rows in matrix $B$ (3).
 
 $$ CD = 
-\begin{bmatrix} 3&-1&7 \\
-                -9&3&6 \end{bmatrix}
-\begin{bmatrix} 1&7 \\
-                5&-4 \\
-                2&6 \\
-                4&0 \end{bmatrix} $$
+\begin{bmatrix} c_{11}&c_{12}&c_{13} \\
+                c_{21}&c_{22}&c_{23} \end{bmatrix}
+\begin{bmatrix} d_{11}&d_{12} \\
+                d_{21}&d_{22} \\
+                d_{31}&d_{32} \\
+                d_{41}&d_{42} \end{bmatrix} $$
 
 This time, finding $CD$ is impossible. The number of columns in matrix $C$, the first matrix, is 3, but the number of rows in matrix $D$, the second matrix, is 4. Since the numbers do not match, it is impossible to compute this matrix multiplication. As we will mention later, it is why the commutative property in matrix multiplication does not work (i.e., $AB \neq BA$).
 
@@ -42,8 +42,32 @@ $$ AB =
 \begin{bmatrix} \square&\square&\square \\
                 \square&\square&\square \end{bmatrix} $$
 
-In this example. matrix $A$ has 2 rows and 3 columns, and matrix $B$ has 3 rows and 3 columns. The outcome matrix of this multiplication must have 2 rows and 3 columns because $A$ has 2 rows and $B$ has 3 columns. Now, we are going to have a deeper look at how to fill in those $\square$ in the next section.
+In this example. matrix $A$ has 2 rows and 3 columns, and matrix $B$ has 3 rows and 3 columns. The outcome matrix of this multiplication must have 2 rows and 3 columns because $A$ has 2 rows and $B$ has 3 columns. Now, we will have a deeper look at how to fill in those $\square$ in the next section.
 
 ## Dot Products & Fill In
 
-In this final step, as the subtitle name explains, we are going to fill the outcome matrix with the result of dot products. Let's say we want to fill the first row first column entry. We choose 
+In this final step, as the subtitle name explains, we will fill the outcome matrix with the result of dot products. Let's say we want to fill the first-row first-column entry. We choose the first row of the first matrix and the first column of the second matrix. Then, we find the dot product of these to fill the entry. Let's continue with the example above. Recall that you multiply each entry and find the sum to compute a dot product.
+
+$$ \begin{bmatrix} 1&3&8 \end{bmatrix}
+\begin{bmatrix} 1 \\
+                -5 \\
+                4 \end{bmatrix} 
+= (1)(1) + (3)(-5) + (8)(4) = 18 $$
+
+So, we found the first-row first-column entry of $AB$.
+
+$$ AB = \begin{bmatrix} 18&\square&\square \\
+                        \square&\square&\square \end{bmatrix} $$
+
+More generally speaking, if you want to find the $i$th row and $j$th column of the outcome matrix, you will choose the $i$th row of the first matrix and the $j$th column from the second matrix and calculate their dot product. Let's find the second row second column of our outcome matrix. We choose the second row of the first matrix and the second column.
+
+$$ \begin{bmatrix} -7&2&4 \end{bmatrix}
+\begin{bmatrix} 2 \\
+                0 \\
+                9 \end{bmatrix}
+= (-7)(2) + (2)(0) + (4)(9) = 22 $$
+
+## Useful Matrix Multiplication Properties
+
+* $AB \neq BA$ (Commutative property does not hold.)
+* 
