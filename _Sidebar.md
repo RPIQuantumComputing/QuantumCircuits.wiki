@@ -1,7 +1,7 @@
 ## Principles of Quantum Computing
 ### [Quantum Properties](https://github.com/dylansheils/QuantumCircuits/wiki/Quantum-Properties)
-### [What makes the Quantum properties possible?](https://github.com/dylansheils/QuantumCircuits/wiki/What-makes-the-Quantum-properties-possible)
-### [Representing Qubits](https://github.com/dylansheils/QuantumCircuits/wiki/Interference:-Where-the-magic-happens!)
+### [What makes Quantum properties possible?](https://github.com/dylansheils/QuantumCircuits/wiki/What-Makes-Quantum-Properties-Possible)
+### [Representing Qubits](https://github.com/dylansheils/QuantumCircuits/wiki/Representing-Qubits)
 
 
 ## Ideas of Quantum Computing
