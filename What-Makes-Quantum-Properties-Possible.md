@@ -1,8 +1,9 @@
-Wave properties: Waves, such as light and water waves, travel with a unique velocity. Further, waves interact with each other to form complex patterns in a process called interference. Sometimes waves can add onto each other to create a bigger wave (constructive interference), and sometimes waves can cancel each other out (destructive interference)
+**Wave properties**: Waves, such as light and water waves, travel with a unique velocity. Further, waves interact with each other to form complex patterns in a process called interference. Sometimes waves can add onto each other to create a bigger wave (constructive interference), and sometimes waves can cancel each other out (destructive interference)
 
-Particle properties: Particles have mass, a definite, discrete location, and also travel with a certain velocity. Anything that can be measured consistently in a particle is called a particle property.
+**Particle properties**: Particles have mass, a definite, discrete location, and also travel with a certain velocity. Anything that can be measured consistently in a particle is called a particle property.
 
-Double-slit experiment: The double-slit experiment helps visualize the differences between waves and particles. In this experiment, the wave or particle is aimed at two slits, behind which is a plain wall. Particles pass through either the left or the right slit, and create two lines of discrete spots on the wall. Waves passing through the slits interfere with each other and create a pattern of bright and dark lines on the wall.
+**Double-slit experiment**: The double-slit experiment helps visualize the differences between waves and particles. In this experiment, the wave or particle is aimed at two slits, behind which is a plain wall. Particles pass through either the left or the right slit, and create two lines of discrete spots on the wall. Waves passing through the slits interfere with each other and create a pattern of bright and dark lines on the wall.
+
 
 Explanation:
 
