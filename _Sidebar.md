@@ -1,3 +1,9 @@
+## Principles of Quantum Computing
+### [What is a qubit?](https://github.com/dylansheils/QuantumCircuits/wiki/What-is-a-qubit%3F)
+### [What is entanglement?](https://github.com/dylansheils/QuantumCircuits/wiki/What-is-entangelement%3F)
+### [Interference: Where the magic happens!](https://github.com/dylansheils/QuantumCircuits/wiki/Interference:-Where-the-magic-happens!)
+
+
 ## Ideas of Quantum Computing
 ### [What is a qubit?](https://github.com/dylansheils/QuantumCircuits/wiki/What-is-a-qubit%3F)
 ### [What is entanglement?](https://github.com/dylansheils/QuantumCircuits/wiki/What-is-entangelement%3F)
