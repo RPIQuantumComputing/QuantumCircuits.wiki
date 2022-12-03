@@ -6,16 +6,16 @@
 
 https://github.com/dylansheils/QuantumCircuits/blob/0cf310a1e2e65f27bca1c98a5669b3fe51b45cc9/source/Double-slit%20experiment.png
 
-source/Double-slit experiment.png
+**Explanation**:
 
-Explanation:
+**Wave-particle duality**: Quantum objects show both wave-like and particle-like properties. When quantum objects, such as photons and electrons, are used in a double slit experiment, they create discrete spots (like particles) but the spots are arranged in an interference pattern (like waves). Because of wave-particle duality, we can think of qubits as both waves and particles.
 
-Wave-particle duality: Quantum objects show both wave-like and particle-like properties. When quantum objects, such as photons and electrons, are used in a double slit experiment, they create discrete spots (like particles) but the spots are arranged in an interference pattern (like waves). Because of wave-particle duality, we can think of qubits as both waves and particles.
+https://github.com/dylansheils/QuantumCircuits/blob/0cf310a1e2e65f27bca1c98a5669b3fe51b45cc9/source/Double-slit%20experiment2.png
 
-Superposition with waves: Superposition stems from wave-particle duality. Using the wave nature of qubits, we can represent the two states of the qubit (0 and 1) with two waves. To create a superposition state, we can combine these waves.
+**Superposition with waves**: Superposition stems from wave-particle duality. Using the wave nature of qubits, we can represent the two states of the qubit (0 and 1) with two waves. To create a superposition state, we can combine these waves.
 
-Interference with waves: Interference also stems from wave-particle duality, and can be described as the addition or subtraction of the waves representing qubit states. Both superposition and interference involve overlap between waves.
+**Interference with waves**: Interference also stems from wave-particle duality, and can be described as the addition or subtraction of the waves representing qubit states. Both superposition and interference involve overlap between waves.
 
-Discretization with waves: The discreteness of the quantum world comes into play when quantum objects are confined. Confinement of waves forces them to only take certain shapes or energies. In the quantum world, confinement can exist naturally or artificially.
+**Discretization with waves**: The discreteness of the quantum world comes into play when quantum objects are confined. Confinement of waves forces them to only take certain shapes or energies. In the quantum world, confinement can exist naturally or artificially.
 Ex.  in a trapped ion qubit, where the negatively charged electron is confined by the positively charged nucleus.
 Ex. such as through electric circuits in superconducting qubits.
