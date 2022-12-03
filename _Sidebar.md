@@ -2,6 +2,12 @@
 ### [Quantum Properties](https://github.com/dylansheils/QuantumCircuits/wiki/Quantum-Properties)
 ### [What makes Quantum properties possible?](https://github.com/dylansheils/QuantumCircuits/wiki/What-Makes-Quantum-Properties-Possible)
 ### [Representing Qubits](https://github.com/dylansheils/QuantumCircuits/wiki/Representing-Qubits)
+### [How to find out what state the qubit was in?](https://github.com/dylansheils/QuantumCircuits/wiki/How-to-find-out-what-state-the-qubit-was-in?)
+### [Vectors](https://github.com/dylansheils/QuantumCircuits/wiki/Vectors)
+### [Matrices](https://github.com/dylansheils/QuantumCircuits/wiki/Matrices)
+### [Multi Qubit Circuits](https://github.com/dylansheils/QuantumCircuits/wiki/Multi-Qubit-Circuits)
+
+
 
 
 ## Ideas of Quantum Computing
