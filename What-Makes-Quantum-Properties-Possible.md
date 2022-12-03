@@ -6,6 +6,8 @@
 
 https://github.com/dylansheils/QuantumCircuits/blob/0cf310a1e2e65f27bca1c98a5669b3fe51b45cc9/source/Double-slit%20experiment.png
 
+source/Double-slit experiment.png
+
 Explanation:
 
 Wave-particle duality: Quantum objects show both wave-like and particle-like properties. When quantum objects, such as photons and electrons, are used in a double slit experiment, they create discrete spots (like particles) but the spots are arranged in an interference pattern (like waves). Because of wave-particle duality, we can think of qubits as both waves and particles.
