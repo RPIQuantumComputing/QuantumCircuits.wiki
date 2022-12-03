@@ -4,6 +4,7 @@
 
 **Double-slit experiment**: The double-slit experiment helps visualize the differences between waves and particles. In this experiment, the wave or particle is aimed at two slits, behind which is a plain wall. Particles pass through either the left or the right slit, and create two lines of discrete spots on the wall. Waves passing through the slits interfere with each other and create a pattern of bright and dark lines on the wall.
 
+https://github.com/dylansheils/QuantumCircuits/blob/0cf310a1e2e65f27bca1c98a5669b3fe51b45cc9/source/Double-slit%20experiment.png
 
 Explanation:
 
