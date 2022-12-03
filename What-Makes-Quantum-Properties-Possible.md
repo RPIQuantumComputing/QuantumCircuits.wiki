@@ -17,7 +17,5 @@ https://github.com/dylansheils/QuantumCircuits/blob/0cf310a1e2e65f27bca1c98a5669
 **Interference with waves**: Interference also stems from wave-particle duality, and can be described as the addition or subtraction of the waves representing qubit states. Both superposition and interference involve overlap between waves.
 
 **Discretization with waves**: The discreteness of the quantum world comes into play when quantum objects are confined. Confinement of waves forces them to only take certain shapes or energies. In the quantum world, confinement can exist naturally or artificially.
-`
-***
-`Ex.  in a trapped ion qubit, where the negatively charged electron is confined by the positively charged nucleus.
+`  `Ex.  in a trapped ion qubit, where the negatively charged electron is confined by the positively charged nucleus.
 Ex. such as through electric circuits in superconducting qubits.
