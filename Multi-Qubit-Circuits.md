@@ -3,8 +3,8 @@
 **Multi-qubit circuits**: A multi-qubit circuit is a circuit with more than one qubit. Each qubit can have any number of gates on it
 
 **Types of Gate**s: 
-- Single qubit gates: These are all the gates we are familiar with - X, Z, H, Rx, Rz. They all act on a single qubit at a time. However, any 2x2 Unitary Matrix is a valid single qubit gate composable with this gate set, i.e. the gate set given is computationally complete. 
-- Control gates: These gates act on multiple qubits and only apply their operation if their control qubits are in the one state. Note, controls can be in a superposition leading to a situation where the gate is both applied and not applied, pending on which basis state one wishes to consider.
+- **Single qubit gates**: These are all the gates we are familiar with - X, Z, H, Rx, Rz. They all act on a single qubit at a time. However, any 2x2 Unitary Matrix is a valid single qubit gate composable with this gate set, i.e. the gate set given is computationally complete. 
+- **Control gates**: These gates act on multiple qubits and only apply their operation if their control qubits are in the one state. Note, controls can be in a superposition leading to a situation where the gate is both applied and not applied, pending on which basis state one wishes to consider.
 
 **Controlled Gates**: The control qubit is not affected by the gate - its state remains unchanged. The target qubit is dependent on the control qubit. If the control qubit is in state |0>, no gate is applied to the target qubit. If the control qubit is in state |1>, a gate is applied to the target qubit. The specific gate that gets applied to the target qubit determines the name of the gate. If the gate that gets applied is an X gate, we call it a controlled X (CX) gate. If it is a Z gate, we call it a controlled Z (CZ) gate.
 
