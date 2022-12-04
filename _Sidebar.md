@@ -19,3 +19,5 @@
 ### [Introduction to Linear Algebra](https://github.com/dylansheils/QuantumCircuits/wiki/Introduction-to-Linear-Algebra)
 ### [Matrix Multiplication](https://github.com/dylansheils/QuantumCircuits/wiki/Matrix-Multiplication)
 ### [Linear Operation and Linear Transformation](https://github.com/dylansheils/QuantumCircuits/wiki/Linear-Operators-and-Linear-Transformation)
+### [Eigenvalues and Eigenvectors](https://github.com/dylansheils/QuantumCircuits/wiki/Eigenvalues-and-Eigenvectors)
+### [Complex Numbers](https://github.com/dylansheils/QuantumCircuits/wiki/Complex-Numbers)
