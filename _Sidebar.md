@@ -7,17 +7,14 @@
 ### [Matrices](https://github.com/dylansheils/QuantumCircuits/wiki/Matrices)
 ### [Multi Qubit Circuits](https://github.com/dylansheils/QuantumCircuits/wiki/Multi-Qubit-Circuits)
 
-
-
-
-## Ideas of Quantum Computing
-### [What is a qubit?](https://github.com/dylansheils/QuantumCircuits/wiki/What-is-a-qubit%3F)
-### [What is entanglement?](https://github.com/dylansheils/QuantumCircuits/wiki/What-is-entangelement%3F)
-### [Interference: Where the magic happens!](https://github.com/dylansheils/QuantumCircuits/wiki/Interference:-Where-the-magic-happens!)
-
 ## Introduction to the Mathematics of Quantum Computing
 ### [Introduction to Linear Algebra](https://github.com/dylansheils/QuantumCircuits/wiki/Introduction-to-Linear-Algebra)
 ### [Matrix Multiplication](https://github.com/dylansheils/QuantumCircuits/wiki/Matrix-Multiplication)
 ### [Linear Operation and Linear Transformation](https://github.com/dylansheils/QuantumCircuits/wiki/Linear-Operators-and-Linear-Transformation)
 ### [Eigenvalues and Eigenvectors](https://github.com/dylansheils/QuantumCircuits/wiki/Eigenvalues-and-Eigenvectors)
 ### [Complex Numbers](https://github.com/dylansheils/QuantumCircuits/wiki/Complex-Numbers)
+
+## Ideas of Quantum Computing
+### [What is a qubit?](https://github.com/dylansheils/QuantumCircuits/wiki/What-is-a-qubit%3F)
+### [What is entanglement?](https://github.com/dylansheils/QuantumCircuits/wiki/What-is-entangelement%3F)
+### [Interference: Where the magic happens!](https://github.com/dylansheils/QuantumCircuits/wiki/Interference:-Where-the-magic-happens!)
