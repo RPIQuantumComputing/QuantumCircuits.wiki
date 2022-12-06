@@ -8,7 +8,7 @@
 
 **Controlled Gates**: The control qubit is not affected by the gate - its state remains unchanged. The target qubit is dependent on the control qubit. If the control qubit is in state |0>, no gate is applied to the target qubit. If the control qubit is in state |1>, a gate is applied to the target qubit. The specific gate that gets applied to the target qubit determines the name of the gate. If the gate that gets applied is an X gate, we call it a controlled X (CX) gate. If it is a Z gate, we call it a controlled Z (CZ) gate.
 
-https://github.com/dylansheils/QuantumCircuits/blob/0cf310a1e2e65f27bca1c98a5669b3fe51b45cc9/source/controll%20gate.png
+![Control](https://github.com/dylansheils/QuantumCircuits/blob/0cf310a1e2e65f27bca1c98a5669b3fe51b45cc9/source/controll%20gate.png)
 
 **Representing Multi Qubits** 
 
