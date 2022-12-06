@@ -6,7 +6,7 @@
 
 - We can visualize this collapse by thinking about the wave representation of qubit states. If the qubit is in a superposition state before measurement, its wave will collapse to the wave representing the |0> state or the |1> state after measurement.
 
-https://github.com/dylansheils/QuantumCircuits/blob/0cf310a1e2e65f27bca1c98a5669b3fe51b45cc9/source/Measurement.png 
+![Circuit](https://github.com/dylansheils/QuantumCircuits/blob/0cf310a1e2e65f27bca1c98a5669b3fe51b45cc9/source/Measurement.png)
 
 When we make measurements on a circuit, we get one of two answers, either  |0> or |1>. Some circuits have a definite answer to this question. For other circuits there isn’t a definite answer to this question. When dealing with qubits in superposition, the measurement we get is a random result. Sometimes we will get |0>, and sometimes we will get |1>. 
 
