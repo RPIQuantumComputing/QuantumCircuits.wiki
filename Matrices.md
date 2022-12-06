@@ -1,7 +1,7 @@
 **Matrix notation**: In any quantum circuit, we apply quantum gates to the initial quantum state to find the final quantum state. The transformation of the input state to the output is achieved using a matrix.
 
 For single-qubit gates, a matrix consists of two columns of numbers.
-https://github.com/dylansheils/QuantumCircuits/blob/0cf310a1e2e65f27bca1c98a5669b3fe51b45cc9/source/Matrices.png
+![SingleQubit](https://github.com/dylansheils/QuantumCircuits/blob/0cf310a1e2e65f27bca1c98a5669b3fe51b45cc9/source/Matrices.png)
 
 **Using matrices**: We can use the matrix for a quantum gate to calculate the result of applying that gate to a quantum state. To find this result, we multiply the matrix for the quantum gate with the vector for the quantum state.
 
