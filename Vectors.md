@@ -12,6 +12,6 @@
 				
 **Vector normalization**: The Bloch sphere has a radius of 1 unit. Since all quantum states lie on the Bloch sphere, they must have a length of 1 unit as well. Therefore, we must ensure that the vector for any quantum state we write down has a length of 1. This process is known as normalization. Here are the steps for normalizing quantum states:	
 
-https://github.com/dylansheils/QuantumCircuits/blob/0cf310a1e2e65f27bca1c98a5669b3fe51b45cc9/source/Vector%20Normalization.png
+![Normalization](https://github.com/dylansheils/QuantumCircuits/blob/0cf310a1e2e65f27bca1c98a5669b3fe51b45cc9/source/Vector%20Normalization.png)
 		
 **Phase**: To obtain the |+> state, we added the contributions of the |0> and |1> states together. Another way to make an equal superposition is to subtract these contributions. This process leads to the |-> state	
