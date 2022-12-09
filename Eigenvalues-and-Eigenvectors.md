@@ -17,24 +17,23 @@ A - \lambda I &= [0] \\
 
 Now, we see that the characteristic equation is in terms of the determinant of $A - \lambda I$. If we find a determinant of $A - \lambda I$, there would be a polynomial equation of $\lambda$. If we solve that equation, we obtain the eigenvalues of matrix $A$. Let's find the eigenvalues of $A$.
 
-$$ A = \begin{bmatrix} 2&7 \\ 
+$$ A = \begin{bmatrix} 2&10 \\ 
 1&3 \end{bmatrix} $$
 
 By using the formula above, we can get a characteristic equation.
 
 $$ \begin{align*}
-\det(A - \lambda I) &= \begin{vmatrix} 2-\lambda & 7 \\
+\det(A - \lambda I) &= \begin{vmatrix} 2-\lambda & 10 \\
 1 & 3 - \lambda \end{vmatrix} \\
-&= (2-\lambda)(3-\lambda) - 7 = 0
+&= (2-\lambda)(3-\lambda) - 10 = 0
 \end{align*} $$
 
 We solve for $\lambda$, then we obtain the eigenvalues of $A$.
 
 $$ \begin{align*}
-(2-\lambda)(3-\lambda) - 7 &= \lambda^2 -5\lambda - 1 \\
+(2-\lambda)(3-\lambda) - 10 = \lambda^2 -5\lambda - 4 \Rightarrow (\lambda+1)(\lambda-5) = 0
 \end{align*} $$
 
-$$ \frac{}{}
 
 ## Eigenvectors
 
