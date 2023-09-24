@@ -20,6 +20,7 @@
 ### [What is a qubit?](https://github.com/dylansheils/QuantumCircuits/wiki/What-is-a-qubit%3F)
 ### [What is entanglement?](https://github.com/dylansheils/QuantumCircuits/wiki/What-is-entangelement%3F)
 ### [Interference: Where the magic happens!](https://github.com/dylansheils/QuantumCircuits/wiki/Interference:-Where-the-magic-happens!)
+### [Physical Simulation](https://github.com/dylansheils/QuantumCircuits/wiki/How-to-perform-Physical-Simulation)
 
 ## Algorithms in Quantum Computing
 ### [Generalization of DV QC Algorithms](https://github.com/dylansheils/QuantumCircuits/wiki/Continuous-Variables-generalization-of-Discrete-Variables)
