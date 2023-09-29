@@ -1,5 +1,3 @@
-# Variationally Quantum Eigensolver
-
 ## Description
 Quantum
 
