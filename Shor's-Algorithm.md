@@ -38,4 +38,5 @@ To apply Euclid's Algorithm, we take N mod(s') = r_1, where s' is the number we 
 
 Now that we have s, we can easily find t by t = N/s, and our problem is solved. The entirety of Shor's Algorithm takes logarithmic time, since the number of times you have to repeat the process is logarithmic in relation to the size of the number. 
 
+[SWAP g^whatever FOR FANCY LaTeX VERSIONS OR SOMETHING, IDK]
 
