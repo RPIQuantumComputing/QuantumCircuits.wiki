@@ -11,7 +11,7 @@ Let N = s * t, where N is the large multiple of primes, and s and t are prime fa
 
 [EXPLAIN g^(p/2) +- 1]
 
-Shor's Algorithm is the process of taking any guess g of what s could be and transforms it into a g^(p/2) +- 1 that probably shares factors with N, where p is some integer. So we make a quantum circuit that takes a number |x> as input and computes g^x. It then sets another qubit to g^x to give you |x, g^x>. We then create another quantum circuit that takes |x, g^x> and calculates how much larger than m\*N g^x is, where m is some integer, i.e. |x, +r>, where +r = g^x mod(m*N). 
+Shor's Algorithm is the process of taking any guess g of what s could be and transforms it into a g^(p/2) +- 1 that probably shares factors with N, where p is some integer. So we make a quantum circuit that takes a number |x> as input and computes g^x. It then sets another qubit to g^x to give you |x, g^x>. We then create another quantum circuit that takes |x, g^x> and calculates how much larger than m\*N g^x is, where m is some integer, i.e. |x, +r>, where +r = g^x mod(m\*N). 
 
 However, we run into a problem. We can't just measure this superposition to find the answer, as it would just give you a random one. If you tried to do this to find the factors of the big multiple of primes then you would be no better off in terms of time complexity than randomly guessing factors with a normal computer. So we need to make all the non-p answers to destructively interfere with each other so that the most likely output is |p,+1>. 
 
