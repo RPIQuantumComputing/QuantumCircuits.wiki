@@ -1,4 +1,18 @@
-**Shor's Algorithm:**
-Shor's Algorithm boils down to a period-finding algorithm based on a variety of long-established theorems which can also factor large multiples of primes. The majority of the algorithm can be realized using a classical computer. 
+**Shor's Algorithm**:
+Shor's Algorithm was made famous for its ability to crack RSA encryption and became the poster child of Quantum Computing. Shor's Algorithm boils down to a period-finding algorithm based on a variety of long-established theorems which can also factor large multiples of primes. The majority of the algorithm can be realized using a classical computer. 
 
-**Background:**
+**Background**:
+Suppose two people, Bob and Alice, want to have a conversation. A third person, Charlie, wants to listen in on their conversation. Bob and Alice don't like Charlie, so we want to encrypt the data sent by Bob to Alice and vice versa such that both Bob and Alice can easy decrypt the data, but Charlie cannot. This gets into public keys, private keys, and math covered in networking courses, so we won't go over all of that here. The gist of it is that you can multiply two large primes together to encrypt your data, and if you don't know at least one factor of the multiple of primes then it will take a very, very long time to brute force the factors out and thus decrypt the data.
+
+**The Solution**:
+Note that quantum computation can calculate many answers to a problem all at once for a single given input utilizing a quantum superposition. You will only get one of the answers out at the end, randomly, with different probabilities for each outcome. The key to this is to calculate all the possible answers at once while also cleverly arranging them such that all the wrong answers destructively interfere with each other, leading to the answer you get out likely being the correct one. 
+
+Let N = s * t, where N is the large multiple of primes, and s and t are prime factors of that multiple. We know N, but we do not know s or t. We need only to find s in order to also have t, since t = N/s.
+
+Shor's Algorithm is the process of taking any guess g of what s could be and transforms it into a g^(p/2) +- 1 that probably shares factors with N, where p is some integer. So we make a quantum circuit that takes a number |x> as input and computes g^x. It then sets another qubit to g^x to give you |x, g^x>. We then create another quantum circuit that takes |x, g^x> and calculates how much larger than m*N g^x is, where m is some integer, i.e. |x, +r>, where +r = g^x mod(m*N). 
+
+However, we run into a problem. We can't just measure this superposition to find the answer, as it would just give you a random one. If you tried to do this to find the factors of the big multiple of primes then you would be no better off in terms of time complexity than randomly guessing factors with a normal computer. So we need to make all the non-p answers to destructively interfere with each other so that the most likely output is |p,+1>. 
+
+This is possible due to another mathematical observation which is arguably the most important part of the algorithm. If we knew what p was, we could get a g^p = m * N + 1. If instead we feed it a random number for p, it's probably going to give you m_1 * N + b, where b isn't 1. However, if you take g^(a+p) for some integer a, that will return m_2 * N + b, where b is the same value as the previous b. If you take g^(a+2p), that will return m_3 * N + b, where b is again the same b. Only the m values here are different between iterations. This pattern holds for any power of g. Thus we know that p has a repeating property. A cyclical one. Periodic, even. We can take now advantage of this to find p. 
+
+ 
