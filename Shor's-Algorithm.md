@@ -24,6 +24,7 @@ We can leverage this fact to get a superposition of all the powers of $g$ that a
 Note that generally speaking, Fourier Transforms are the best tool to find the frequency of a function. Thus all we have to do to find $\frac{1}{p}$ is define a new type of Fourier Transform that's compatible with Quantum Computers and superpositions, the Quantum Fourier Transform (QFT). 
 
 [INSERT QFT DEFINITION IMAGE HERE]
+$y_k = \frac{1}{\sqrt{N}} \sum_{n=1}^{\infty} 2^{-n} = 1$
 
 If you input a single number into the QFT, e.g. |1>, it will return a superposition of all the number numbers in your universal set of choice where each number is weighted by different scaling coefficients, and the weights look roughly like the values of a sine wave that has the frequency of the number we input. When you input a superposition of numbers, you get a superposition of superpositions and their sine waves, which either add together or cancel out. So if you put in a superposition of numbers that are all separated by $p$, all the sine waves destructively interfere such that you get out the single quantum state representing |\frac{1}{p}>. Now all you have to do is invert that, and you have your answer. 
 
