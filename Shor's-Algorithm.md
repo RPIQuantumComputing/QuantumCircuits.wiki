@@ -39,5 +39,5 @@ If either of these cases takes place, then we simply start the entire algorithm 
 
 To apply Euclid's Algorithm, we take $N mod(s') = r_1$, where $s'$ is the number we found above. Then we take $s' mod(r_1) = r_2$. Then we take $r_1 mod(r_2) = r_3$, and we repeat this process until $r_{n-2} mod(r_{n-1}) = r_n = 0$. Your factor of $N$ is $r_{n-1}$. 
 
-Now that we have $s$, we can easily find $t$ by $t = \frac{N}{s}$, and our problem is solved. The entirety of Shor's Algorithm takes logarithmic time, since the number of times you have to repeat the process is logarithmic in relation to the size of the number. 
+Now that we have $s$, we can easily find $t$ by $t = \frac{N}{s}$, and our problem is solved. The entirety of Shor's Algorithm takes logarithmic time, since the number of times you have to repeat the process is logarithmic in relation to the size of $N$. 
 
