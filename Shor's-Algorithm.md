@@ -9,7 +9,7 @@ Note that quantum computation can utilize a quantum superposition to calculate m
 
 Let N = s * t, where N is the large multiple of primes, and s and t are prime factors of that multiple. We know N, but we do not know s or t. We need only to find s in order to also have t, since t = N/s.
 
-For any pair of numbers A, B that don't share any common factors, if you multiply A\*A\*A\*A\*... enough times, you will eventually arrive at m*B + 1, which is a whole number multiple of B, plus 1. i.e. eventually $A^p = m\*B + 1$ for some p. So we have that g^p = m\*N + 1. We can manipulate this to get (g^(p/2) + 1)(g^(p/2) - 1) = m\*N. 
+For any pair of numbers A, B that don't share any common factors, if you multiply A\*A\*A\*A\*... enough times, you will eventually arrive at m*B + 1, which is a whole number multiple of B, plus 1. i.e. eventually $A^p = m*B + 1$ for some p. So we have that $g^p = m\*N + 1$. We can manipulate this to get $(g^(p/2) + 1)(g^(p/2) - 1) = m*N$. 
 
 Shor's Algorithm is the process of taking any guess g of what s could be and transforming it into a g^(p/2) +- 1 that probably shares factors with N, where p is some integer. So we make a quantum circuit that takes a number |x> as input and computes g^x. It then sets another qubit to g^x to give you |x, g^x>. We then create another quantum circuit that takes |x, g^x> and calculates how much larger than m\*N g^x is, where m is some integer, i.e. |x, +r>, where +r = g^x mod(m\*N). 
 
