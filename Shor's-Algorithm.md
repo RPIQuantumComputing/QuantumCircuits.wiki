@@ -1,4 +1,4 @@
-{\Large **Shor's Algorithm**:}
+**{\Large Shor's Algorithm}**:
 Shor's Algorithm was made famous for its ability to crack RSA encryption and quickly became the poster child of Quantum Computing. Shor's Algorithm boils down to a period-finding algorithm based on a variety of long-established theorems, and as a side effect can also factor large multiples of primes. The majority of the algorithm can be realized using a classical computer. 
 
 **Background**:
