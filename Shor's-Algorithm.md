@@ -21,20 +21,20 @@ If we take our superposition of |x, +r> and only measure the remainder, we will 
 
 We can leverage this fact to get a superposition of all the powers of g that are p apart from each other. These numbers have a frequency of $\frac{1}{p}$, so all we have to do now is find that. 
 
-Note that generally speaking, Fourier Transforms are the best tool to find the frequency of a function. Thus all we have to do to find 1/p is define a new type of Fourier Transform that's compatible with Quantum Computers and superpositions, the Quantum Fourier Transform (QFT). 
+Note that generally speaking, Fourier Transforms are the best tool to find the frequency of a function. Thus all we have to do to find $\frac{1}{p}$ is define a new type of Fourier Transform that's compatible with Quantum Computers and superpositions, the Quantum Fourier Transform (QFT). 
 
 [INSERT QFT DEFINITION IMAGE HERE]
 
-If you input a single number into the QFT, e.g. |1>, it will return a superposition of all the number numbers in your universal set of choice where each number is weighted by different scaling coefficients, and the weights look roughly like the values of a sine wave that has the frequency of the number we input. When you input a superposition of numbers, you get a superposition of superpositions and their sine waves, which either add together or cancel out. So if you put in a superposition of numbers that are all separated by p, all the sine waves destructively interfere such that you get out the single quantum state representing |1/p>. Now all you have to do is invert that, and you have your answer. 
+If you input a single number into the QFT, e.g. |1>, it will return a superposition of all the number numbers in your universal set of choice where each number is weighted by different scaling coefficients, and the weights look roughly like the values of a sine wave that has the frequency of the number we input. When you input a superposition of numbers, you get a superposition of superpositions and their sine waves, which either add together or cancel out. So if you put in a superposition of numbers that are all separated by p, all the sine waves destructively interfere such that you get out the single quantum state representing |$\frac{1}{p}$>. Now all you have to do is invert that, and you have your answer. 
 
 If p is an even integer, then we have g^(p/2) +- 1, which are fairly good guesses for the factors of N. However, we could run into some pitfalls here:
-1. If one of g^(p/2) +- 1 is an exact multiple of N, then the other will be some factor of m. This is useless information, since we are left exactly where we started.  
-2. If p is odd, then p/2 will not return an integer, and g^(p/2) has a very slim chance of being an integer itself, rendering the entire result useless, since prime numbers cannot be non-integers.
+1. If one of $g^{p/2} \pm 1$ is an exact multiple of N, then the other will be some factor of m. This is useless information, since we are left exactly where we started.  
+2. If p is odd, then $\frac{p}{2}$ will not return an integer, and $g^{p/2}$ has a very slim chance of being an integer itself, rendering the entire result useless, since prime numbers cannot be non-integers.
 If either of these happens, then we simply start the entire algorithm from scratch with a different guess. 
 
 If we do manage to get a valid value out of this (which happens 37.5% of the time, giving you a 99% chance to reach this point in fewer than 10 guesses), then we are guaranteed that the value shares at least one factor with N. If we somehow manage to get out s exactly, then we can easily find t. Alternatively, if we instead get some number that shares one or more factors with N but is not itself a factor of N, then we can use Euclid's Algorithm to find s and t. 
 
-To apply Euclid's Algorithm, we take N mod(s') = r_1, where s' is the number we found above. Then we take s' mod(r_1) = r_2. Then we take r_1 mod(r_2) = r_3, and we repeat this process until r_n = 0. Your factor of N is r_(n-1). 
+To apply Euclid's Algorithm, we take $N mod(s') = r_1$, where $s'$ is the number we found above. Then we take $s' mod(r_1) = r_2$. Then we take $r_1 mod(r_2) = r_3$, and we repeat this process until $r_n = 0$. Your factor of $N$ is $r_{n-1}$. 
 
-Now that we have s, we can easily find t by t = N/s, and our problem is solved. The entirety of Shor's Algorithm takes logarithmic time, since the number of times you have to repeat the process is logarithmic in relation to the size of the number. 
+Now that we have $s$, we can easily find $t$ by $t = \frac{N}{s}$, and our problem is solved. The entirety of Shor's Algorithm takes logarithmic time, since the number of times you have to repeat the process is logarithmic in relation to the size of the number. 
 
