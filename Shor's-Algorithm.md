@@ -7,7 +7,7 @@ Suppose two people, Bob and Alice, want to have a conversation. A third person, 
 **The Solution**:
 Note that quantum computation can utilize a quantum superposition to calculate many answers to a problem all at once for a single given input. You will only get one of the answers out at the end, randomly, with different probabilities for each outcome. The key to this is to calculate all the possible answers at once while also cleverly arranging them such that all the wrong answers destructively interfere with each other, leading to the answer you get out likely being the correct one. 
 
-Let $N = s * t$, where $N$ is the large multiple of primes, and s and t are prime factors of that multiple. We know $N$, but we do not know $s$ or $t$. We need only to find $s$ in order to also have $t$, since $t = \frac{N}{s}$.
+Let $N = s * t$, where $N$ is the large multiple of primes, and $s$ and $t$ are prime factors of that multiple. We know $N$, but we do not know $s$ or $t$. We need only to find $s$ in order to also have $t$, since $t = \frac{N}{s}$.
 
 For any pair of numbers $A$, $B$ that don't share any common factors, if you multiply $A\*A\*A\*A\*...$ enough times, you will eventually arrive at $m*B + 1$, which is a whole number multiple of $B$, plus $1$. i.e. eventually $A^p = m\*B + 1$ for some $p$. So we have that $g^p = m\*N + 1$. We can manipulate this to get $(g^{p/2} + 1)(g^{p/2} - 1) = m\*N$. 
 
