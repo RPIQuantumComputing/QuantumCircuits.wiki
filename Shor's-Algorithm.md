@@ -33,7 +33,7 @@ If you input a single number into the QFT, e.g. | $1$ >, it will return a superp
 
 If $p$ is an even integer, then we have $g^{p/2} \pm 1$, which are fairly good guesses for the factors of $N$. However, we could run into some pitfalls here:
 1. If one of $g^{p/2} \pm 1$ is an exact multiple of $N$, then the other will be some factor of $m$. This is useless information, since we are left exactly where we started.  
-2. If $p$ is odd, then $\frac{p}{2}$ will not return an integer, and $g^{p/2}$ has a very slim chance of being an integer itself, rendering the entire result useless, since prime numbers cannot be non-integers.
+2. If $p$ is odd, then $\frac{p}{2}$ will not return an integer, and $g^{p/2}$ won't be an integer either, rendering the entire result useless, since prime numbers cannot be non-integers.
 If either of these happens, then we simply start the entire algorithm from scratch with a different guess. 
 
 If we do manage to get a valid value out of this (which happens 37.5% of the time, giving you a 99% chance to reach this point in fewer than 10 guesses), then we are guaranteed that the value shares at least one factor with $N$. If we somehow manage to get out $s$ exactly, then we can easily find $t$. Alternatively, if we instead get some number that shares one or more factors with $N$ but is not itself a factor of $N$, then we can use Euclid's Algorithm to find $s$ and $t$. 
