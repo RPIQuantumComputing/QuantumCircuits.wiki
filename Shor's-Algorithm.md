@@ -24,7 +24,7 @@ We can leverage this fact to get a superposition of all the powers of $g$ that a
 Note that generally speaking, Fourier Transforms are the best tool to find the frequency of a function. Thus all we have to do to find $\frac{1}{p}$ is define a new type of Fourier Transform that's compatible with Quantum Computers and superpositions, the Quantum Fourier Transform (QFT). 
 
 
-
+Given a vector $(x_0, x_1, ... x_{N-1}) \in \mathbb{C}$
 $${\Large y_k = \frac{1}{\sqrt{N}} \displaystyle \sum_{n=0}^{N-1} x_n e^{\frac{-2 \pi i n k}{N}} }$$
 
 
