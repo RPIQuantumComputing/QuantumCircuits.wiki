@@ -2,3 +2,4 @@ To start, we can first define what is a continuous variable and what is a discre
 
 One example of the continuous variables generalization within quantum computing would be the famous Grover's algorithm, invented by Lov Grover in 1996, is used for data mining, or finding pattern in extremely large sets of data where a classical computer will find that it is impossible, basically anything to do with searching through a large data set. In simple terms, Grover's algorithm uses oscillation from a generalized of an ever increasing angle from a generalized x interval to estimate the y interval, or the desired result.
 
+When compared to classical computers, quantum computers are faster and smarter, it takes advantage of physical laws and complex probability in order to measure continuous variables.
