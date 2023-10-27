@@ -123,3 +123,4 @@ Okay, sure, this variational approach, called Quantum Variational Eigensolving (
 
 The reason for the final line has to do with something called the area growth law of Hilbert spaces in quantum mechanics, but I will leave that to other works to tell you more about. Thus, the hard work is over-you now should have a good conceptual understanding for how to perform physical simulation on a quantum computer from the ground up! What will you do with this power? 
 
+![Real Life VQE](https://ibb.co/cwcKTTf)
