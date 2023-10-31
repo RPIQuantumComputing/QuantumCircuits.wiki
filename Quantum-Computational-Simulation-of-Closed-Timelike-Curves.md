@@ -5,4 +5,11 @@ A recent study suggests that quantum circuits can be used to simulate non-classi
 **Background**
 
 **Closed Timelike Curves**
-A Closed Timelike Curve (CTC) is a hypothetical construct that breaks chronology. A CTC is a space-time worldline that loops backwards in time. Particles that follow CTC's could travel backwards in relation to chronology-respecting observers. CTC's don't violate general relativity, but lead to logical paradoxes (e.g. the grandfather paradox).
+
+A Closed Timelike Curve (CTC) is a hypothetical construct that breaks chronology. A CTC is a space-time worldline that loops backwards in time. Particles that follow CTC's could travel backwards in relation to chronology-respecting observers. CTC's don't violate general relativity, but lead to logical paradoxes (e.g. the grandfather paradox). There are two possible theories that could make CTC's self-consistent, however. These include:
+
+1. Deutsch's CTC's (DCTC's):
+DCTC's conserve a time traveling particle's state, but not its correlations (such as entanglement) with chronology respecting systems. 
+
+2. Postselected CTC's (PCTC's):
+PCTC's are equivalent to quantum circuits that involve postselection and/or conditioning on certain measurement outcomes and entanglement (this type of circuit has already been realized in past experiments). PCTC's cast CTC's as quantum communication channels to the past. Whether a measurement happens before or after the PCTC doesn't affect the measurement statistics. This ensures that the time traveling particle preserves its correlations with chronology-respecting systems.  
