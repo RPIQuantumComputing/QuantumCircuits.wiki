@@ -21,6 +21,7 @@
 ### [What is entanglement?](https://github.com/dylansheils/QuantumCircuits/wiki/What-is-entangelement%3F)
 ### [Interference: Where the magic happens!](https://github.com/dylansheils/QuantumCircuits/wiki/Interference:-Where-the-magic-happens!)
 ### [Physical Simulation](https://github.com/dylansheils/QuantumCircuits/wiki/How-to-perform-Physical-Simulation)
+### [Closed Timelike Curves](https://github.com/dylansheils/QuantumCircuits/wiki/Quantum-Computational-Simulation-of-Closed-Timelike-Curves)
 
 ## Algorithms in Quantum Computing
 ### [Shor's Algorithm](https://github.com/dylansheils/QuantumCircuits/wiki/Shor's-Algorithm)
