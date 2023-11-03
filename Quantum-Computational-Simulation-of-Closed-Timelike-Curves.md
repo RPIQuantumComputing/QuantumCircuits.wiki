@@ -12,4 +12,10 @@ A Closed Timelike Curve (CTC) is a hypothetical construct that breaks chronology
 DCTC's conserve a time traveling particle's state, but not its correlations (such as entanglement) with chronology respecting systems. 
 
 2. Postselected CTC's (PCTC's):
-PCTC's are equivalent to quantum circuits that involve postselection and/or conditioning on certain measurement outcomes and entanglement (this type of circuit has already been realized in past experiments). PCTC's cast CTC's as quantum communication channels to the past. Whether a measurement happens before or after the PCTC doesn't affect the measurement statistics. This ensures that the time traveling particle preserves its correlations with chronology-respecting systems.  
+PCTC's are equivalent to quantum circuits that involve postselection and/or conditioning on certain measurement outcomes and entanglement (this type of circuit has already been realized in past experiments). PCTC's cast CTC's as quantum communication channels to the past. Whether a measurement happens before or after the PCTC doesn't affect the measurement statistics. This ensures that the time traveling particle preserves its correlations with chronology-respecting systems. 
+
+Quantum circuits with entangled inputs can effectively realize PCTC's. We say "effectively" because the act of proving that time travel actually occurred is an impossible task. That said, this study is fairly confident that its results properly model time travel. 
+
+**The Study**
+
+The study used a Gedankenexperiment -- a type of conceptual study made popular by Einstein. It was basically an elaborate thought experiment. 
