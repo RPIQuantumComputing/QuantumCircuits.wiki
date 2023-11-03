@@ -1,0 +1,1 @@
+Quantum Neural Networks, or QNN, is not just an extension of classical neural networks, it is more an reimagining combined with quantum mechanics principles
