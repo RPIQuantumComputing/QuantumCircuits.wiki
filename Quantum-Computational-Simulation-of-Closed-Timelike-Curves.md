@@ -18,4 +18,8 @@ Quantum circuits with entangled inputs can effectively realize PCTC's. We say "e
 
 **The Study**
 
-The study used a Gedankenexperiment -- a type of conceptual study made popular by Einstein. It was basically an elaborate thought experiment. 
+The study used a Gedankenexperiment -- a type of conceptual study made popular by Einstein. It was basically an elaborate thought experiment. The researchers did not send any quantum particles back in time, nor did they do any work on quantum computers. The study's did propose a quantum circuit though, but it sports a 75% failure rate for time travel if implemented. This work is entirely hypothetical. It also assumes the existence of Closed Timelike Curves, which have not yet been proven to exist, and may cause logical paradoxes if they did. Regardless, the study used quantum entanglement properties to simulate them. The expansion of this study into real time travel would require the existence of quantum gravity, which is also a hotly debated topic. 
+
+**The Process**
+
+ The study's experiment is largely an information processing task. The researchers used probes that were inserted into some unknown quantum interaction. 
