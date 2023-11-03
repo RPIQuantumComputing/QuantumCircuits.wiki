@@ -20,7 +20,10 @@ Quantum circuits with entangled inputs can effectively realize PCTC's. We say "e
 
 Quantum Metrology is the field of using nonclassical phenomena to estimate unknown parameters. Optimal input states of circuits and final measurements of probes are often only known after the end of an experiment. This study aims to increase the total amount of information that can be gained from Quantum Metrology, effectively learning information from the future before it is even generated. 
 
-A common goal in Quantum Metrology is to estimate the strength of a weak interaction between a system in state | $\phi$ >
+A common goal in Quantum Metrology is to estimate the strength of a weak interaction between a system in state | $\phi$ > and a system in state | $\psi$ >. Measuring probes too frequently can make them stop measuring their surroundings until they reset. It is possible to not have enough memory to store all the probes' data. It is also possible to not have the computational power necessary to process the probes' contents after the measurement occurs. Therefore it's usually a good idea to reduce the number of probes you measure. You can use weak-value amplification for this. 
+
+Weak-value amplification is an involved process. You first initialize the system with some quantum state. The system interacts with a probe, which measures your quantum state, collapsing the quantum superposition. The key piece is that the circuit logic ensures that the measurement only happens if measuring the state would yield a desired output quantum state. Of course, this only works a small fraction of the total runs given that the logic uses probabilistic estimates rather than exact finite measurements, and as such can produce false output. This process would be a byproduct of non-classical chronology-violating physics if implemented in the real world. 
+
 
 **The Study**
 
@@ -31,3 +34,7 @@ The study used a Gedankenexperiment -- a type of conceptual study made popular b
  The study's experiment is largely an information processing task. The researchers used probes that were inserted into some unknown quantum interaction. The goal is to infer as much information as possible from each probe. If the input data is "optimal," then the information taken from each probe can exceed any information value that is achievable via classical physics. 
 
 However, you can only know which input would have been optimal after the interaction. So the idea is to try to change the input by teleporting the optimal input back in time using entanglement manipulation and a quantum information teleportation circuit. The "effective time travel" teleporter sometimes fails though (about 3/4 of the time), but the algorithm ensures that after enough tries you can actually gain more information about the probe than possible via classical physics, effectively learning data from the future. 
+
+**TLDR**
+
+If you assume that going back in time puts an exact reference to you in the same timeline but in the past, if a few more unproven quantum mechanical properties hold, and if you teleport information from the present to the past, then in the past you will get information about the future. QED. 
