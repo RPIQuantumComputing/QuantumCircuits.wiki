@@ -22,4 +22,6 @@ The study used a Gedankenexperiment -- a type of conceptual study made popular b
 
 **The Process**
 
- The study's experiment is largely an information processing task. The researchers used probes that were inserted into some unknown quantum interaction. 
+ The study's experiment is largely an information processing task. The researchers used probes that were inserted into some unknown quantum interaction. The goal is to infer as much information as possible from each probe. If the input data is "optimal," then the information taken from each probe can exceed any information value that is achievable via classical physics. 
+
+However, you can only know which input would have been optimal after the interaction. So the idea is to try to change the input by teleporting the optimal input back in time using entanglement manipulation and a quantum information teleportation circuit. 
