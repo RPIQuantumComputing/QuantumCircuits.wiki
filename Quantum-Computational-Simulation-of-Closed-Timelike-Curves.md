@@ -2,7 +2,7 @@
 
 A recent study suggests that quantum circuits can be used to simulate non-classical representations of physics, specifically breaking chronology and reversing a particle's direction in time. The thought experiment revolves around quantum teleportation algorithms and Closed Timelike Curves. It is worth noting that Closed Timelike Curves are not yet proven to exist, and as such the results of this study should be taken with a grain of salt. At the very least, this study provides a useful model for non-classical physics simulations that take advantage of quantum computers' quantum mechanical foundations. 
 
-**Background**
+#Background
 
 **Closed Timelike Curves**
 
@@ -24,4 +24,4 @@ The study used a Gedankenexperiment -- a type of conceptual study made popular b
 
  The study's experiment is largely an information processing task. The researchers used probes that were inserted into some unknown quantum interaction. The goal is to infer as much information as possible from each probe. If the input data is "optimal," then the information taken from each probe can exceed any information value that is achievable via classical physics. 
 
-However, you can only know which input would have been optimal after the interaction. So the idea is to try to change the input by teleporting the optimal input back in time using entanglement manipulation and a quantum information teleportation circuit. 
+However, you can only know which input would have been optimal after the interaction. So the idea is to try to change the input by teleporting the optimal input back in time using entanglement manipulation and a quantum information teleportation circuit. The "effective time travel" teleporter sometimes fails though (about 3/4 of the time), but the algorithm ensures that after enough tries you can actually gain more information about the probe than possible via classical physics, effectively learning data from the future. 
