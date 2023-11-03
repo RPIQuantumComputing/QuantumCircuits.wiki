@@ -16,6 +16,12 @@ PCTC's are equivalent to quantum circuits that involve postselection and/or cond
 
 Quantum circuits with entangled inputs can effectively realize PCTC's. We say "effectively" because the act of proving that time travel actually occurred is an impossible task. That said, this study is fairly confident that its results properly model time travel. 
 
+**Quantum Metrology**
+
+Quantum Metrology is the field of using nonclassical phenomena to estimate unknown parameters. Optimal input states of circuits and final measurements of probes are often only known after the end of an experiment. This study aims to increase the total amount of information that can be gained from Quantum Metrology, effectively learning information from the future before it is even generated. 
+
+A common goal in Quantum Metrology is to estimate the strength of a weak interaction between a system in state | $\phi$ >
+
 **The Study**
 
 The study used a Gedankenexperiment -- a type of conceptual study made popular by Einstein. It was basically an elaborate thought experiment. The researchers did not send any quantum particles back in time, nor did they do any work on quantum computers. The study's did propose a quantum circuit though, but it sports a 75% failure rate for time travel if implemented. This work is entirely hypothetical. It also assumes the existence of Closed Timelike Curves, which have not yet been proven to exist, and may cause logical paradoxes if they did. Regardless, the study used quantum entanglement properties to simulate them. The expansion of this study into real time travel would require the existence of quantum gravity, which is also a hotly debated topic. 
