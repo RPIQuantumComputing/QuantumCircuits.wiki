@@ -37,4 +37,4 @@ However, you can only know which input would have been optimal after the interac
 
 **TLDR**
 
-If you assume that going back in time puts an exact reference to you in the same timeline but in the past, if a few more unproven quantum mechanical properties hold, and if you teleport information from the present to the past, then in the past you will get information about the future. QED. 
+If you assume that going back in time puts an exact reference to you in the same timeline but in the past, if a few more unproven quantum mechanical properties hold, and if you teleport information from the present to the past, then in the past you will receive information about the future (and also the grandfather paradox is avoided because we assume it is avoided). QED. 
