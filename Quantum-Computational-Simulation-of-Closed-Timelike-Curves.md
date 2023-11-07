@@ -32,7 +32,7 @@ Weak-Value Amplification concentrates the amount of information that is processe
 
 The goal of this Weak-Value Amplification process is to condense a large amount of information into just a few probes. One probe measures the system, A, and depending on the outcome, decides to throw out or keep (postselect) the data from probe B. This is especially useful to avoid the probe pitfalls listed above. We also know that B is only worth measuring if B carries a large amount of information. 
 
-So we attempt to perform the information distillation process and probabilistically determine if B will carry a large amount of information such that we can then measure it. If a weak value's magnitude exceeds the greatest eigenvalue of $\varpi^{\~}_{a}$ for qubit a, that value is called anomalous. 
+So we attempt to perform the information distillation process and probabilistically determine if B will carry a large amount of information such that we can then measure it. If a weak value's magnitude exceeds the greatest eigenvalue of $\varpi^{\^}_{a}$ for qubit a, that value is called anomalous. 
 
 
 **The Study**
