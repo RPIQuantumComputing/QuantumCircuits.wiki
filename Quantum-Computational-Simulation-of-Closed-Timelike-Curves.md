@@ -45,6 +45,9 @@ The study used a Gedankenexperiment -- a type of conceptual study made popular b
 
 However, you can only know which input would have been optimal after the interaction. So the idea is to try to change the input by teleporting the optimal input back in time using entanglement manipulation and a quantum information teleportation circuit. The "effective time travel" teleporter sometimes fails though (about 3/4 of the time), but the algorithm ensures that after enough tries you can actually gain more information about the probe than possible via classical physics, effectively learning data from the future. 
 
+The goal of this part is to satisfy the conditions necessary for the Weak-Value Amplification to work. As such, we must choose a qubit's input state and a final measurement basis manually. To do so, you would need knowledge of $\hat{\varpi_{a}}$. This would be next to impossible if $\hat{\varpi_{a}}$ and the postselection basis are unknown. The solution is to make a quantum-teleportation circuit that allows you to send the end state backwards in time. According to the study, repeated iterations of this process yield anomalously large weak values about 25% of the time. This implies that when it does work, the circuit amplifies the quantum fisher information about $\theta$ to values not achievable by classical physics. 
+
+
 **TLDR**
 
 Basically if you assume that going back in time puts an exact reference to you in the same timeline but in the past, if a few more unproven and possibly unprovable quantum mechanical properties hold, and if you teleport information from the present to the past, then in the past you will receive information about the future (and also the grandfather paradox is avoided because we assume it is avoided). QED. 
