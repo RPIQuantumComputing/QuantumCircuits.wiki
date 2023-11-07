@@ -14,6 +14,8 @@ DCTC's conserve a time traveling particle's state, but not its correlations (suc
 2. Postselected CTC's (PCTC's):
 PCTC's are equivalent to quantum circuits that involve postselection and/or conditioning on certain measurement outcomes and entanglement (this type of circuit has already been realized in past experiments). PCTC's cast CTC's as quantum communication channels to the past. Whether a measurement happens before or after the PCTC doesn't affect the measurement statistics. This ensures that the time traveling particle preserves its correlations with chronology-respecting systems. 
 
+CTC's are also proposed to give a few advantages to computing. It has been hypothesized that PCTCs could boost a computer's computational power, and that this could even apply to classical computers. This follows from the ability to enable nonclassical advantages, allowing computers to compute things in the past. 
+
 Quantum circuits with entangled inputs can effectively realize PCTC's. We say "effectively" because the act of proving that time travel actually occurred is an impossible task. That said, this study is fairly confident that its results properly model time travel. 
 
 **Quantum Metrology**
