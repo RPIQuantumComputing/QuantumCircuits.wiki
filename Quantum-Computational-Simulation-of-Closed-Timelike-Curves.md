@@ -26,6 +26,10 @@ A common goal in Quantum Metrology is to estimate the strength of a weak interac
 
 Weak-value amplification is an involved process. You first initialize the system with some quantum state. The system interacts with a probe, which measures your quantum state, collapsing the quantum superposition. The key piece is that the circuit logic ensures that the measurement only happens if measuring the state would yield a desired output quantum state. Of course, this only works a small fraction of the total runs given that the logic uses probabilistic estimates rather than exact finite measurements, and as such can produce false output. This process would be a byproduct of non-classical chronology-violating physics if implemented in the real world. 
 
+**Weak-Value Amplification**
+
+Weak-value amplification concentrates the amount of information that is processed, which increases the amount of information gained per probe. A metrologist can then infer an unknown parameter $\theta$ by measuring N copies of state | $\phi_\theta$ >. If you then apply some metrological amplification formulas, such as the Cramér-Rao inequality, you can find the unbiased $\theta_e$. 
+
 
 **The Study**
 
