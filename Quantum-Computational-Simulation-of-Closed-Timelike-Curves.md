@@ -9,12 +9,12 @@ A recent study suggests that quantum circuits can be used to simulate non-classi
 A Closed Timelike Curve (CTC) is a hypothetical construct that breaks chronology. A CTC is a space-time worldline that loops backwards in time. Particles that follow CTC's could travel backwards in relation to chronology-respecting observers. CTC's do not violate general relativity, but lead to logical paradoxes (e.g. the grandfather paradox). There are two possible theories that could make CTC's self-consistent, however. These include:
 
 1. Deutsch's CTC's (DCTC's):
-DCTC's conserve a time-traveling particle's state, but not its correlations (such as entanglement) with chronology respecting systems. 
+DCTC's conserve a time-traveling particle's state, but not its correlations (such as entanglement) with chronology-respecting systems. 
 
 2. Postselected CTC's (PCTC's):
 PCTC's are equivalent to quantum circuits that involve postselection and/or conditioning on certain measurement outcomes and entanglement (this type of circuit has already been realized in past experiments). PCTC's cast CTC's as quantum communication channels to the past. Whether a measurement happens before or after the PCTC doesn't affect the measurement statistics. This ensures that the time traveling particle preserves its correlations with chronology-respecting systems. 
 
-CTC's are also proposed to give a few advantages to computing. It has been hypothesized that PCTCs could boost a computer's computational power, and that this could even apply to classical computers. This follows from the ability to enable nonclassical advantages, allowing computers to compute things in the past. 
+CTC's are also proposed to give a few advantages to computing. It has been hypothesized that PCTCs could boost a computer's computational power, and that this boost could even apply to classical computers. This follows from the ability to enable nonclassical advantages, allowing computers to compute their desired outputs in the past. 
 
 Quantum circuits with entangled inputs can effectively realize PCTC's. We say "effectively" because the act of proving that time travel actually occurred is an impossible task. That said, this study is fairly confident that its results properly model time travel. 
 
@@ -22,7 +22,7 @@ Quantum circuits with entangled inputs can effectively realize PCTC's. We say "e
 
 Quantum Metrology is the field of using nonclassical phenomena to estimate unknown parameters. Optimal input states of circuits and final measurements of probes are often only known after the end of an experiment. This study aims to increase the total amount of information that can be gained from Quantum Metrology, effectively learning information from the future before it is even generated. 
 
-A common goal in Quantum Metrology is to estimate the strength of a weak interaction between a system in state | $\phi$ > and a system in state | $\psi$ >. Measuring probes too frequently can make them stop measuring their surroundings until they reset. It is possible to not have enough memory to store all the probes' data. It is also possible to not have the computational power necessary to process the probes' contents after the measurement occurs. Therefore it's usually a good idea to reduce the number of probes you measure. You can use weak-value amplification for this. 
+A common goal in Quantum Metrology is to estimate the strength of a weak interaction between a system in state | $\phi$ > and a system in state | $\psi$ >. Measuring probes too frequently can make them stop measuring their surroundings until they reset. It is possible to not have enough memory to store all the probes' data. It is also possible to not have the computational power necessary to process the probes' contents after the measurement occurs. Therefore it's usually a good idea to reduce the number of probes you measure. You can use Weak-Value Amplification for this. 
 
 Weak-value amplification is an involved process. You first initialize the system with some quantum state. The system interacts with a probe, which measures your quantum state, collapsing the quantum superposition. The key piece is that the circuit logic ensures that the measurement only happens if measuring the state would yield a desired output quantum state. Of course, this only works a small fraction of the total runs given that the logic uses probabilistic estimates rather than exact finite measurements, and as such can produce false output. This process would be a byproduct of non-classical chronology-violating physics if implemented in the real world. 
 
