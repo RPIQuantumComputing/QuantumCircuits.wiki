@@ -28,7 +28,11 @@ Weak-value amplification is an involved process. You first initialize the system
 
 **Weak-Value Amplification**
 
-Weak-value amplification concentrates the amount of information that is processed, which increases the amount of information gained per probe. A metrologist can then infer an unknown parameter $\theta$ by measuring N copies of state | $\phi_\theta$ >. If you then apply some metrological amplification formulas, such as the Cramér-Rao inequality, you can find the unbiased $\theta_e$. 
+Weak-Value Amplification concentrates the amount of information that is processed, which increases the amount of information gained per probe. A metrologist can then infer an unknown parameter $\theta$ by measuring N copies of state | $\phi_\theta$ >. If you then apply some metrological amplification formulas, such as the Cramér-Rao inequality, you can find the unbiased $\theta_e$. You can also apply the Quantum Fisher Information Function, which quantifies the average amount of information gathered about $\theta$ per optimal measurement. Then some quantum mechanical equations are applied, and the data is sanitized and processed to a usable product. 
+
+The goal of this Weak-Value Amplification process is to condense a large amount of information into just a few probes. One probe measures the system, A, and depending on the outcome, decides to throw out or keep (postselect) the data from probe B. This is especially useful to avoid the probe pitfalls listed above. We also know that B is only worth measuring if B carries a large amount of information. 
+
+So we attempt to perform the information distillation process and probabilistically determine if B will carry a large amount of information such that we can then measure it. If a weak value's magnitude exceeds the greatest eigenvalue of $Pi^{^}_{a}$ for qubit a, that value is called anomalous. 
 
 
 **The Study**
