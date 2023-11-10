@@ -1,1 +1,1 @@
-place holder
+Quantum Boltzmann Machines or QBM in short it is a quantum machine learning algorithm designed to find underlying patterns and correlations between the inputted data. Quantum Boltzmann Machines takes advantage of quantum concepts such as entanglement and superposition to determine multiple solutions with acute accuracy at the same time, thus it is primarily adept at solving complex problems, those with large amounts of inputs or data. 
