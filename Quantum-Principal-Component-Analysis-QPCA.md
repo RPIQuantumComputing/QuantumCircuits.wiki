@@ -1,1 +1,1 @@
-placeholder
+Quantum principal component analysis, or QPCA, is an extension of classical principal component analysis, a widely used dimensionality reduction technique, into quantum mechanics to identify the most important feature or information in any datasets.
