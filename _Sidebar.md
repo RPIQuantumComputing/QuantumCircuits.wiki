@@ -25,5 +25,6 @@
 
 ## Algorithms in Quantum Computing
 ### [Shor's Algorithm](https://github.com/dylansheils/QuantumCircuits/wiki/Shor's-Algorithm)
+### [QAOA](https://github.com/dylansheils/QuantumCircuits/wiki/Quantum-Approximate-Optimization-Algorithm)
 ### [Generalization of DV QC Algorithms](https://github.com/dylansheils/QuantumCircuits/wiki/Continuous-Variables-generalization-of-Discrete-Variables)
 ### [Error Correction](https://github.com/dylansheils/QuantumCircuits/wiki/Error-Correction)
