@@ -1,5 +1,3 @@
-# The Impacts of Quantum Computing in Society
-
 Quantum computing is a new and exciting technological advancement within human society, offering numerous advantages that can greatly help humans in their lives. In this article, we will explore the endless possibilities quantum computing can offer to us as individuals and as a society.
 
 ## Medical Advancements - A Benefit
