@@ -1,1 +1,1 @@
-placeholder
+Quantum generative adversarial networks or QGAN is an extension of classical generative adversarial networks and is a powerful machine learning algorithm that is used mainly for the generation of synthetic data into quantum mechanics and concepts, and as usual, the extension into quantum mechanics in theory is able to enhance the capabilities of the two main parts of a generative adversarial networks in order to be able to compute larger data points.
