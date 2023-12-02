@@ -9,4 +9,4 @@ The third step is the Controlled Unitary Operations: where we apply a series of 
 
 The fourth step is the Inverse Quantum Fourier Transform (QFT): where we apply the inverse quantum Fourier transform to the ancilla register. This step maps the phase information encoded in the ancilla register to the computational basis states.
 
-The fifth and final step is the Measurement: where we measure the ancilla register. The measurement outcome corresponds to an estimation of the phase θ.
+The fifth and final step is the Measurement: where we measure the ancilla register, this is also the measurement outcome corresponds to an estimation of the phase and the result we want to achieve from the quantum phase estimation process.
