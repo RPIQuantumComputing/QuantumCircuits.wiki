@@ -13,8 +13,6 @@
 ### [Linear Transformation](https://github.com/dylansheils/QuantumCircuits/wiki/Linear-Transformation)
 ### [Eigenvalues and Eigenvectors](https://github.com/dylansheils/QuantumCircuits/wiki/Eigenvalues-and-Eigenvectors)
 ### [Complex Numbers](https://github.com/dylansheils/QuantumCircuits/wiki/Complex-Numbers)
-### [Inner Vector Space]()
-### [Bra-Ket Notation]()
 
 ## Ideas of Quantum Computing
 ### [What is a qubit?](https://github.com/dylansheils/QuantumCircuits/wiki/What-is-a-qubit%3F)
