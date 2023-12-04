@@ -1,1 +1,1 @@
-placeholder
+Quantum K-Means algorithm is an extension of classical k-means clustering algorithm into quantum mechanics, this algorithm in its classical state was mainly used for clustering data points into k numbers of distinct groups, the quantum version leverages quantum computing principles to improve and provide computational advantages over its classical counterpart.
