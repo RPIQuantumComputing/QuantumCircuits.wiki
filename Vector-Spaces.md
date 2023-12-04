@@ -1,6 +1,6 @@
 ## What is a Vector Space?
 
- A vector space is a set $V$ along with an addition on $V$ and a scalar multiplication on V such that the following properties are true
+A vector space is a set $V$ along with an addition on $V$ and a scalar multiplication on V such that five properties are satisfied. These five properties are as follows, where the term $F$ refers to a given field, which for our purposes will either refer to the set of real numbers $R$ or the set of complex numbers $C$. 
 
 > **_commutativity_**
 >
@@ -38,11 +38,15 @@
 > a(u+v) = au + av \land (a+b)v = av + bv \qquad \forall a,b \in F \land \forall u,v \in V
 > $$
 
+&nbsp;
+
 In the context of a vector space, addition and scalar multiplication can be defined like so... 
 
 > _**Addition:**_ addition on a set $V$ is a function that assigns an element $u+v \in V$ to each pair of elements $u, v\in V$. 
 >
 > _**Scalar Multiplication:**_ scalar multiplication on a set $V$ is a function that assigns an element $\lambda v\in V$ to each $\lambda \in F$ and each $v \in V$.
+
+&nbsp;
 
 Scalar multiplication is defined by $F$, so when describing vector spaces it is common practice to describe the vector space $V$ by saying $V$ is a vector space over $F$, rather than simply saying $V$ is a vector space. The two main kinds of vector spaces, are the real vector space and the complex vector space and they can appropriately be defined as such...
 
@@ -51,7 +55,21 @@ Scalar multiplication is defined by $F$, so when describing vector spaces it is 
 > _**Complex Vector Space:**_ a vector space over $C$.
 
 ## Vector Space Notation
-vector space notated as $F^S$
+### $F^n$ Notation
+
+$F^n$ is the most common example of a vector space, of field $F$ and dimensionality $n$. It can be represented as an $nxn$ matrix, and can be described more precisely with the following definition.  
+
+> $F^n$ is the set of all lists of length $n$ of elements of $F$:
+>
+> $$
+> F^n = \\{(x_1,...,x_n) : x_j \in F \\; | \\; j = 1,...,n\\}
+> $$
+>
+> For $(x_1,...,x_n) \in F^n$ and $j \in {1,...,n}$, we say that $x_j$ is the %j^{th}$ coordinate of $(x_1,...,x_n)$.
+
+### $F^S$ Notation
+
+$F^S$ is another example of a vector space, which can be described using the following definition. 
 
 > * If $S$ is a set, then $F^S$ denotes the set of function form $S$ to $F$
 >
@@ -67,8 +85,32 @@ vector space notated as $F^S$
 > (\lambda f)(x) = \lambda f(x) \qquad \forall x\in S
 > $$
 
-additive inverse of a vector space
+### Additive Inverse Notation
 
 > Let $v, w \in V$. Then
 > * $-v$ denotes the additive inverse of $v$
 > * $w-v$ is defined to be $w + (-v)$
+
+## Vector Subspaces
+
+A subset $U$ of $V$ is referred to as a subspace of $V$ if $U$ is also a vector space (using the same addition and scalar multiplication as on $V$) In more precise terms a subset $U$ of $V$ is a subspace of $V$ if and only if $U$ satisfies the following three conditions:
+
+> _**additive identity:**_
+>
+> $$
+> 0 \in U
+> $$
+>
+> _**closed under addition:**_
+>
+> $$
+> u,w \in U \implies u+w \in U
+> $$
+>
+> _**closed under scalar multiplication:**_
+>
+> $$
+> a \in F \land u \in U \implies au \in U
+> $$
+>
+
