@@ -8,4 +8,8 @@ There are several Reinforcement algorithms, some of the most prominent ones are:
 * Monte Carlo Methods: This algorithm estimates the value function or policy by averaging the returns calculated from the entire sequences of interactions an agent has with the environment from the initial state to a terminal state.
 
 There are also several quantum reinforcement learning algorithms, here is some prominent ones:
-* 
+* Quantum Approximate Policy Iteration (QAPI): A QRL algorithm that combines classical RL techniques with quantum computing, it uses a quantum circuit to represent the policy and employs classical optimization methods to update the policy parameters based on the estimated values of the quantum policy.
+* Quantum Advantage Actor-Critic (QAAC): A QRL algorithm that is based off of the actor-critic framework, it uses a quantum circuit to represent the actor and estimates the critic using quantum techniques, and the two are updated iteratively to improve the policy and value estimates.
+* Quantum Advantage SARSA (QASARSA): A QRL algorithm based off of the SARSA algorithm, an extension into quantum mechanics, it uses quantum circuits to represent the policy and estimates the action-value function using quantum methods, QASARSA also updates the policy and action-value estimates based on the observed rewards and the next quantum state-action pair.
+
+
