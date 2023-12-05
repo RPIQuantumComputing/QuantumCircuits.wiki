@@ -1,1 +1,2 @@
-placeholder
+Quantum Reinforcement learning is a field that combines the principles of reinforcement learning with quantum computing. Reinforcement learning is a branch of machine learning where an agent learns to make sequential decisions in an environment to maximize a reward signal. The goal that QRL tries to leverage is to utilize the unique properties of quantum systems, such as superposition and entanglement, to enhance the efficiency and effectiveness of the reinforcement learning process, basically, the key idea is to use quantum algorithms and quantum computing devices to improve the performance of RL algorithms in solving complex problems. 
+
