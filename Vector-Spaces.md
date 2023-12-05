@@ -114,3 +114,32 @@ A subset $U$ of $V$ is referred to as a subspace of $V$ if $U$ is also a vector 
 > $$
 >
 
+## Sums of Vector Subspaces
+
+Given that vector subspaces are subsets of a vector space which themselves are vector spaces, to understand the definition how a sum of vector spaces is defined, it is important to understandhow the sum of subsets is defined.
+
+> Suppose $U_1,...,U_m$ are subsets of $V$. The sum of $U_1,...,U_m$, denoted $U_1+ \cdots +U_m$, is the set of all possible sums of elements of $U_1,...,U_m$. To be more precise,
+>
+> $$
+> U_1 + \cdots + U_m = \\{u_1 + \cdots + u_m : u_1 \in U_1,...,u_m \in U_m \\}.
+> $$
+>
+
+Of some important note is that the sum of subspaces $U_1,...,U_m$ of $V$ represents the smallest subspace of $V$ containing $U_1,...,U_m$. 
+
+When it comes to the sums of subspaces there is a special type of sum known as the direct sum. The direct sum of subspaces can be defined like so...
+
+> Suppose $U_1,...,U_m$ are subspaces of $V$.
+>
+> - The sum $U_1 + \cdots + U_m$ is called a direct sum if each element of  $U_1 + \cdots + U_m$ can be written in only one wway as a sum $u_1 + \cdots + u_m$, where $u_j$ is in $U_j$.
+>
+> - If $U_1 + \cdots + U_m$ is a direct sum, then $U_1 \oplus U_m$ denotes $U_1 + \cdots + U_m$, with the $\oplus$ notation serving as an indication that this is a direct sum.
+
+By definition, supposing $U1, ..., U_m$ are subspaces of V, then $U_1 + \cdots + U_m$ will be a direct sum if and only if the only way to write $0$ as a sum, $u_1+...+u_m$ where each $u_j$ is in the subpsace $U_j$, is by taking each $u_j$ equal to $0$. Additionally, supposing $U$ and $W$ are subspaces of $V$, then $U+W$ is a direct sum if and only if the intersection of $U$ and $W$, $U \cap W$, must be $\\{0\\}$.
+
+
+
+
+
+
+
