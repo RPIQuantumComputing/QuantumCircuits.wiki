@@ -11,5 +11,8 @@ There are also several quantum reinforcement learning algorithms, here is some p
 * Quantum Approximate Policy Iteration (QAPI): A QRL algorithm that combines classical RL techniques with quantum computing, it uses a quantum circuit to represent the policy and employs classical optimization methods to update the policy parameters based on the estimated values of the quantum policy.
 * Quantum Advantage Actor-Critic (QAAC): A QRL algorithm that is based off of the actor-critic framework, it uses a quantum circuit to represent the actor and estimates the critic using quantum techniques, and the two are updated iteratively to improve the policy and value estimates.
 * Quantum Advantage SARSA (QASARSA): A QRL algorithm based off of the SARSA algorithm, an extension into quantum mechanics, it uses quantum circuits to represent the policy and estimates the action-value function using quantum methods, QASARSA also updates the policy and action-value estimates based on the observed rewards and the next quantum state-action pair.
+* Quantum Monte Carlo Tree Search (QMCTS): A QRL algorithm that combines quantum mechanics with Monte Carlo Tree Search as well as reinforcement learning. It uses quantum techniques to simulate and evaluate potential actions in a tree-like search structure, enabling more efficient exploration and exploitation of the action space or environment.
+* Quantum Deep Q-Network (QDQN): A QRL algorithm that extends the Deep Q-Network (DQN) algorithm into quantum mechanics, by using quantum circuits to approximate the Q-function and leverages quantum algorithms for efficient optimization and exploration.
+
 
 
