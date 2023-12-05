@@ -6,3 +6,6 @@ There are several Reinforcement algorithms, some of the most prominent ones are:
 * SARSA: An on-policy RL algorithm that stands for State Action Reward State Action., it is designed similar to Q-Learning, SARSA estimates the action-value function as well, but it updates the Q-values based on the current action as well as the next action taken in the environment.
 * Actor-Critic Methods: This algorithm combines elements of both value-based and policy-based methods, and they maintain both a policy network, which is called the actor. and a value function network, the critic. The actor selects actions based on the policy, while the critic estimates the value of the current state, some examples of the Actor-Critic methods includes Advantage Actor-Critic (A2C) and Asynchronous Advantage Actor-Critic (A3C).
 * Monte Carlo Methods: This algorithm estimates the value function or policy by averaging the returns calculated from the entire sequences of interactions an agent has with the environment from the initial state to a terminal state.
+
+There are also several quantum reinforcement learning algorithms, here is some prominent ones:
+* 
