@@ -93,6 +93,7 @@ $F^S$ is another example of a vector space, which can be described using the fol
 
 ## Vector Subspaces
 
+### Addition of Subsets
 A subset $U$ of $V$ is referred to as a subspace of $V$ if $U$ is also a vector space (using the same addition and scalar multiplication as on $V$) In more precise terms a subset $U$ of $V$ is a subspace of $V$ if and only if $U$ satisfies the following three conditions:
 
 > _**additive identity:**_
@@ -139,6 +140,8 @@ By definition, supposing $U1, ..., U_m$ are subspaces of V, then $U_1 + \cdots +
 
 ## Finite-Dimensional Vector Spaces
 
+### Linear Combinations
+
 Linear Combination
 
 > A linear combination of a list $v_1,...,v_m$ of vectors in V is a vector of the form...
@@ -163,6 +166,8 @@ The span of a list of vectors in $V$ is the smallest subspace of $V$ containing 
 
 A vector space is described as finite-dimensional if some list of vectors in it spans the vector space. A vector space is then referred to as infinite-dimensional if is not finite dimensional, and thus there exists no set of vectors in the vector space that spans the vector space.
 
+### Linear Independence and Dependence
+
 Linear Independence
 
 > - A list $v_1,...,v_m$ of vectors in $V$ is called linearly independent if the only choice of $a_1,...,a_m \in F$ that makes $a_1 v_1 + \cdots + a_m v_m$ equal $ is $a_1 = \cdots = a_m = 0$
@@ -179,7 +184,10 @@ In a finite-dimension vector space, the length of every linearly independent lis
 
 Every subspace of a finite-dimensional vector space is finite-dimensional. 
 
-basis
+### Dimension
+
+To being to understand the definition of the dimension of a vector space, it is necessary to first understand what the basis of a vector space is. The basis of a vector space can be defined as follows...
+
 > A basis of $V$ is a list of vectors in $V$ that is linearly independent and spans $V$. This means
 > A list $v_1,...,v_n$ of vectors in $V$ is a basis of $V$ if and only if every $v \in V$ can be written in the form
 > $$
@@ -188,23 +196,24 @@ basis
 >
 > where $a_1,...,a_n \in F$
 
-Every spanning list in a vector space can be reduced to a basis of the vector space. Every finite-dimensional vector space has a basis. Every linearly independent list of vectors in a finite-dimensional vector space can be extended to a basis of the vectors space. Suppose $V$ is finite-dimensional and $U$ is a subspace of $V$. Then there is a subspace $W$ of $V$ such that $V = U \oplus W$. Any two bases of a finite-dimensional vector space have the same length.
+Now that the definition of a basis has been established, there are several properties of bases which should be established. For one, every spanning list in a vector space can be reduced to a basis of the vector space. Additionally, every finite-dimensional vector space has a basis, and every linearly independent list of vectors in a finite-dimensional vector space can be extended to a basis of the vectors space. Finally it should be noted that any two bases of a finite-dimensional vector space have the same length. 
 
-Dimension
+So now there is the main question, what is the dimension of a vector space. The dimension of a vector space and its notation can be defined like so...
 
 > - The dimension of a finite-dimensional vector space is the length of any basis of the vector space
 >
 > - the dimension of $V$ (if $V$ is finite-dimensional) is denoted by $dim \\; V$
 
-If $V$ is finite-dimensional and $U$ is a subspace of $V$, then $dim \\; U \leq dim \\; V$
+Among the properties of vector space's dimension one is that if $V$ is finite-dimensional and $U$ is a subspace of $V$, then $dim \\; U \leq dim \\; V$.
+Additionally, supposing $V$ is finite-dimensional, every spanning list of vectors in $V$ with length $dim \\; V$ will be a basis of $V$.
 
-Supposing $V$ is finite-dimensional. Then every spanning list of vectors in $V$ with length $dim \\; V$ is a basis of $V$.
+When it comes to comes to the sum of two subspaces, the dimension of the result can be defined as follows...
 
-If $U_1$ and $U_2$ are subspaces of a finite-dimensional vector space, then
-
-$$
-dim(U_1+U_2)=dim \\; U_1 + dim \\; U_2 - dim(U_1 \cap U_2)
-$$
+> If $U_1$ and $U_2$ are subspaces of a finite-dimensional vector space, then
+>
+> $$
+> dim(U_1+U_2)=dim \\; U_1 + dim \\; U_2 - dim(U_1 \cap U_2)
+> $$
 
 
 
