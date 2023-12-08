@@ -2,7 +2,7 @@ In a universe devoid of the constraint of time, how would quantum systems perfor
 
 ## What is the Concept of Imaginary Time?
 
-Imaginary time is a introduced in quantum physics to simplify certain calculations. Rather than serving as a conventional construct of time, it functions primarily as a mathematical concept. This involves substituting the time variable _t_ with _i_, where _i_ represents the imaginary unit i = $\sqrt{-1}$ $\sqrt{-1}$.
+Imaginary time is a introduced in quantum physics to simplify certain calculations. Rather than serving as a conventional construct of time, it functions primarily as a mathematical concept. This involves substituting the time variable _t_ with _i_, where _i_ represents the imaginary unit i = $\sqrt{-1}$.
 
 ## What is Ground State and Hamiltonian?
 
