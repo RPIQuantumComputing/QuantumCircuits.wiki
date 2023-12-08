@@ -175,6 +175,38 @@ Linear Dependence
 >
 > - This is to say that a list of vectors $v_1,...,v_m$ of vectors in $V$ is linearly dependent if there exists$ a_1,...,a_m \in F$, not all $, such that $a_1 v_1 + \cdots + a_m v_m = 0$ 
 
+In a finite-dimension vector space, the length of every linearly independent list of vectors is less than or equal to the length of every spanning list of vectors.
+
+Every subspace of a finite-dimensional vector space is finite-dimensional. 
+
+basis
+> A basis of $V$ is a list of vectors in $V$ that is linearly independent and spans $V$. This means
+> A list $v_1,...,v_n$ of vectors in $V$ is a basis of $V$ if and only if every $v \in V$ can be written in the form
+> $$
+> v = a_1 v_1 + \cdots + a_n v_n
+> $$
+>
+> where $a_1,...,a_n \in F$
+
+Every spanning list in a vector space can be reduced to a basis of the vector space. Every finite-dimensional vector space has a basis. Every linearly independent list of vectors in a finite-dimensional vector space can be extended to a basis of the vectors space. Suppose $V$ is finite-dimensional and $U$ is a subspace of $V$. Then there is a subspace $W$ of $V$ such that $V = U \oplus W$. Any two bases of a finite-dimensional vector space have the same length.
+
+Dimension
+
+> - The dimension of a finite-dimensional vector space is the length of any basis of the vector space
+>
+> - the dimension of $V$ (if $V$ is finite-dimensional) is denoted by $dim \\; V$
+
+If $V$ is finite-dimensional and $U$ is a subspace of $V$, then $dim \\; U \leq dim \\; V$
+
+Supposing $V$ is finite-dimensional. Then every spanning list of vectors in $V$ with length $dim \\; V$ is a basis of $V$.
+
+If $U_1$ and $U_2$ are subspaces of a finite-dimensional vector space, then
+
+$$
+dim(U_1+U_2)=dim \\; U_1 + dim \\; U_2 - dim(U_1 \cap U_2)
+$$
+
+
 
 
 
