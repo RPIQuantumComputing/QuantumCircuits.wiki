@@ -14,3 +14,5 @@ QITE involves the application of a unitary transformation to the quantum state, 
 
 ## The Math Behind It
 
+The mathematical formalism of QITE typically involves concepts from linear algebra and quantum mechanics. The algorithm often employs techniques such as the Trotter-Suzuki decomposition to approximate the unitary evolution operator. A pure quantum state is said to _k_-UGS if it's the unique ground state of a _k_-local Hamiltonian $\hat{H}=\sum_{j=1}^m h[j]$, where each local term $\hat{h}[j]$ acts on at most _k_ neighboring qubits. The QITE algorithm is well suited for preparing _k_-UGS states with a relatively small _k_.
+
