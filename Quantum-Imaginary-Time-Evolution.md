@@ -20,5 +20,6 @@ The mathematical formalism of QITE typically involves concepts from linear algeb
 
 The best way to visualize QITE is using __graphical__ tools, used to represent the unnormalized transition that QITE would induce on the superposition corresponding to specific circuit steps. These visualizations aid in intuitively understanding effects of QITE on quantum states.
 
+## Proof of its Correctness
 
 
