@@ -137,6 +137,48 @@ When it comes to the sums of subspaces there is a special type of sum known as t
 
 By definition, supposing $U1, ..., U_m$ are subspaces of V, then $U_1 + \cdots + U_m$ will be a direct sum if and only if the only way to write $0$ as a sum, $u_1+...+u_m$ where each $u_j$ is in the subpsace $U_j$, is by taking each $u_j$ equal to $0$. Additionally, supposing $U$ and $W$ are subspaces of $V$, then $U+W$ is a direct sum if and only if the intersection of $U$ and $W$, $U \cap W$, must be $\\{0\\}$.
 
+## Finite-Dimensional Vector Spaces
+
+Linear Combination
+
+> A linear combination of a list $v_1,...,v_m$ of vectors in V is a vector of the form...
+>
+> $$
+> a_1 v_1 + \cdots + a_m v_m
+> $$
+>
+> where $a_1,...,a_m \in F$
+
+Span
+
+> The set of a linear combinations of a list of vectors $v_1,...,v_m$ in $V$ is called the span of $v_1,...,v_m$ in $V$ is called the span of $v_1,...,v_m$, denoted $span(v_1,...,v_m)$. In other words,
+>
+> $$
+> span(v_1,...,v_m)=\\{a_1 v_1 + \cdots + a_m v_m : a_1, ... ,a_m \in F \\}
+> $$
+>
+> the span of the empty list of vectors is $\\{ 0 \\}$
+
+The span of a list of vectors in $V$ is the smallest subspace of $V$ containing all the vectors in the list. If a span, $span(v_1,...,v_m)$, equals the vector space $V$, it is said that the list of vectors $v_1,...,v_m$ spans $V$.
+
+A vector space is described as finite-dimensional if some list of vectors in it spans the vector space. A vector space is then referred to as infinite-dimensional if is not finite dimensional, and thus there exists no set of vectors in the vector space that spans the vector space.
+
+Linear Independence
+
+> - A list $v_1,...,v_m$ of vectors in $V$ is called linearly independent if the only choice of $a_1,...,a_m \in F$ that makes $a_1 v_1 + \cdots + a_m v_m$ equal $ is $a_1 = \cdots = a_m = 0$
+>
+> - The empty list $()$ is also linearly independent
+
+Linear Dependence
+
+> - A list of vectors in $V$ is described as linearly dependent if it is not linearly independent
+>
+> - This is to say that a list of vectors $v_1,...,v_m$ of vectors in $V$ is linearly dependent if there exists$ a_1,...,a_m \in F$, not all $, such that $a_1 v_1 + \cdots + a_m v_m = 0$ 
+
+
+
+
+
 
 
 
