@@ -10,3 +10,7 @@ QITE (Quantum Imaginary Time Evolution) presents an alternative approach to obta
 
 ## Algorithmic Approach
 
+QITE involves the application of a unitary transformation to the quantum state, aiming to identify the closest unitary transformation mirroring the evolution suggested by imaginary time. This algorithmic strategy allows researchers to simulate the progression of quantum systems towards their ground state, eliminating the necessity for direct physical manipulation.
+
+## The Math Behind It
+
