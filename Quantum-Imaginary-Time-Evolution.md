@@ -6,3 +6,7 @@ Imaginary time is a introduced in quantum physics to simplify certain calculatio
 
 ## What is Ground State and Hamiltonian?
 
+QITE (Quantum Imaginary Time Evolution) presents an alternative approach to obtaining the ground state of a Hamiltonian. This technique emulates the progression of imaginary time evolution through the application unitary operations on a quantum computer. The ground state, representing the system's lowest energy configuration, holds significance in diverse quantum applications, underscoring the need for a thorough understanding of its properties.
+
+## Algorithmic Approach
+
