@@ -1,0 +1,1 @@
+Special thanks to Linear Algebra Done Right by Sheldon Axler whose Many definitions were used in the creation of this page.
