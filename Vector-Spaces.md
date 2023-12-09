@@ -215,6 +215,7 @@ When it comes to comes to the sum of two subspaces, the dimension of the result 
 > dim(U_1+U_2)=dim \\; U_1 + dim \\; U_2 - dim(U_1 \cap U_2)
 > $$
 
+Special thanks to Sheldon Axler's "Linear Algebra Done Right" whose many definitions and facts were used in the making of this page.
 
 
 
