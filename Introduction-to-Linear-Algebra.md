@@ -10,6 +10,6 @@ Linear algebra is essential for quantum computing. Linear algebra is a branch of
 
 
 **Unitary Matrix**: In linear algebra, a unitary matrix is a complex square matrix that satisfies the following property:
-U^{*}U=UU^{*}=I
+$U^{*}U=UU^{*}=I$
 where U^{*} denotes the conjugate transpose of U and I is the identity matrix. In other words, a matrix U is unitary if its conjugate transpose is its inverse.
 
