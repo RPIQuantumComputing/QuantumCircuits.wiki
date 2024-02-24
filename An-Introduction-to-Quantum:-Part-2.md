@@ -8,11 +8,14 @@ When a quantum state is measured, a classical state is obtained. Therefore, the 
 
 Unitary Operations: Explicitly Differentiating between Quantum Information and Classical Information: 
 By this point, it is known that the measurement of a quantum state will depend upon the square of the absolute value of its corresponding vector entity. If discerning the probabilities for different classical states is this simple, it is not unreasonable to initially ask why these probabilities cannot be stored in a probability vector, similar to what is done in classical computing. To further differentiate between quantum information and classical information, we must delve into the world of allowable operations for quantum states. This time, rather than representing operations by stochastic matrices, like how it is done in the classical world, we will represent such operations by unitary matrices. 
+
 ![image](https://github.com/RPIQuantumComputing/QuantumCircuits/assets/129686909/9dc1b7f1-d2c8-4ef1-87be-0f024316882a)
 
 ![image](https://github.com/RPIQuantumComputing/QuantumCircuits/assets/129686909/f8c1f464-8550-4ac2-a0b6-32cc54831674)
 
 There are various types of operations that can be done on qubits: pauli operations, hadamard operations, and phase operations, 
-Some square matrix, U, is unitary if the equations mentioned below are satisfied: 
+Some square matrix, U, is unitary if the equations mentioned below are satisfied:
+ 
 ![image](https://github.com/RPIQuantumComputing/QuantumCircuits/assets/129686909/520fc4a1-cf50-4e9d-8d08-0457b11c3d0a)
- To the right of the equals sign lies the symbol representing the identity matrix. The U with a small symbol next to it represents the conjugate transpose of U: this is the resulting matrix after each entry is transposed to its respective conjugate transpose. 
+ 
+To the right of the equals sign lies the symbol representing the identity matrix. The U with a small symbol next to it represents the conjugate transpose of U: this is the resulting matrix after each entry is transposed to its respective conjugate transpose. 
