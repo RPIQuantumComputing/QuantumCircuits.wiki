@@ -27,3 +27,11 @@ The diffusion operator is a quantum operation that amplifies the amplitudes of t
 <img width="317" alt="Screenshot 2024-02-27 at 4 36 55 PM" src="https://github.com/RPIQuantumComputing/QuantumCircuits/assets/156853143/a82aeeff-a1dc-4407-8c92-dd1bba60bf07">
 
 where I is the identity operator.
+
+Limitations of Grover’s Algorithm:
+
+Limited Speedup: While Grover’s algorithm provides a quadratic speedup over classical algorithms, this significant improvement is most noticeable for problems with large search spaces. For smaller search spaces, the speedup may not be substantial enough to justify the use of this algorithm.
+Hardware Constraints: Grover’s algorithm requires a considerable number of qubits to achieve its speedup, which exceeds the capabilities of many current quantum hardware platforms. This limitation means that the algorithm may not be practical for real-world applications until more powerful quantum hardware becomes available.
+Restricted to Unstructured Search: Grover’s algorithm is specifically designed for unstructured search problems and may not be suitable for other types of problems, such as optimization or simulation tasks.
+Vulnerability to Errors: Like all quantum algorithms, Grover’s algorithm is sensitive to errors caused by noise and decoherence. These errors can impact the algorithm's accuracy and reliability, limiting its practicality in real-world applications.
+Limited Applicability in Cryptography: While Grover’s algorithm can theoretically break certain cryptographic algorithms, it is not universally applicable to all types of encryption. For example, public-key encryption remains secure against Grover’s algorithm due to the nature of the underlying mathematical problems.
