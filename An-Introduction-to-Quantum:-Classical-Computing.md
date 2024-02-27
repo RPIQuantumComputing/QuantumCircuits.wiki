@@ -37,7 +37,7 @@ Probabilistic operations also fall under the realm of operations performed on cl
 ## Introduction to Quantum Information
 In many ways, quantum information is similar to classical information. However, there are some differences. Firstly, the entries of a quantum state vector are complex vectors. Since the entries are complex numbers, the sum of all the vector's elements squared will be equal to one. The simple difference being that quantum information stores complex numbers and classical information stores nonnegative real numbers is conducive for the differences between quantum and classical information. Example states are (1,0), (0,1), (1/rad2, 1rad/2), (1/rad2, -1/rad2), and ((1+2i)/3. Squaring and summing these elements results in a sum of 1. The state (1/rad2, 1/rad2) is known as the plus state, and the state (1/rad2, -1/rad2) is known as the minus state. Therefore, it is appropriate to regard the state (1/rad2, 1/rad2) as the |+> state, and it is appropriate to regard the state (1/rad2, -1/rad2) as the |-> state. Furthermore, it is common to use the notation ∣∣ψ⟩ to represent an arbitrary vector that may not be a standard basis vector.
 <p align="center">
-<img width = "460" height = "300" src="https://github.com/RPIQuantumComputing/QuantumCircuits/assets/129686909/7a6cb4d5-d144-478f-b725-45caa402a3e4">
+<img width = "550" height = "300" src="https://github.com/RPIQuantumComputing/QuantumCircuits/assets/129686909/7a6cb4d5-d144-478f-b725-45caa402a3e4">
 </p>
 
 ## Quantum States of other systems
