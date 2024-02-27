@@ -28,6 +28,12 @@ The diffusion operator is a quantum operation that amplifies the amplitudes of t
 
 where I is the identity operator.
 
+
+
+
+
+
+
 Limitations of Grover’s Algorithm:
 
 Limited Speedup: While Grover’s algorithm provides a quadratic speedup over classical algorithms, this significant improvement is most noticeable for problems with large search spaces. For smaller search spaces, the speedup may not be substantial enough to justify the use of this algorithm.
