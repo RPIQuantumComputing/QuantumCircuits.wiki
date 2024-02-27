@@ -22,7 +22,7 @@ where ∣x⟩ is the state corresponding to the element x.
 2. Diffusion operator: 
 
 The diffusion operator is a quantum operation that amplifies the amplitudes of the states that correspond to the marked element. The diffusion operator can be written as
-
+<p align="center">
 <img width="317" alt="Screenshot 2024-02-27 at 4 36 55 PM" src="https://github.com/RPIQuantumComputing/QuantumCircuits/assets/156853143/a82aeeff-a1dc-4407-8c92-dd1bba60bf07">
 
 where I is the identity operator.
