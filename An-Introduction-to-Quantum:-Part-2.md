@@ -23,7 +23,7 @@ By this point, it is known that the measurement of a quantum state will depend u
 There are various types of operations that can be done on qubits: pauli operations, hadamard operations, and phase operations, 
 Some square matrix, U, is unitary if the equations mentioned below are satisfied:
 <p align="center">
-<img width = "460" height = "300" src="https://github.com/RPIQuantumComputing/QuantumCircuits/assets/129686909/520fc4a1-cf50-4e9d-8d08-0457b11c3d0a">
+<img width = "200" height = "130" src="https://github.com/RPIQuantumComputing/QuantumCircuits/assets/129686909/520fc4a1-cf50-4e9d-8d08-0457b11c3d0a">
 </p>
  
 To the right of the equals sign lies the symbol representing the identity matrix. The U with a small symbol next to it represents the conjugate transpose of U: this is the resulting matrix after each entry is transposed to its respective conjugate transpose. 
