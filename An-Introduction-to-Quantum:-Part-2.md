@@ -1,7 +1,11 @@
 Prior to this wiki page, we expanded upon the definition of classical computing, eventually applying norms seen in classical computing to better understand what quantum information is. 
 
 #Review:
-The entries in quantum state vectors are complex numbers. The sum of all the vector's elements squared is equal to one. 
+The entries in quantum state vectors are complex numbers. The sum of all the vector's elements squared is equal to one. Because of this property unique to quantum information, quantum states are often represented as different vectors on what we call a quantum bloch sphere. This sphere allows us to visualize various quantum states, helping us predict what would happen if we were to rotate a quantum vector state about a particular axis through any various operation. 
+<p align="center">
+<img width = "460" height = "300" src="https://github.com/RPIQuantumComputing/QuantumCircuits/assets/129686909/8145106c-154e-4566-9f76-ff2aded6d090">
+</p>
+
 
 Measuring Quantum States: 
 When a quantum state is measured, a classical state is obtained. Therefore, the measurement of quantum states acts as an "interpreter" of quantum information: it gives a classical state for the purpose of understanding. If and when a quantum state is measured, every classical state in the system has a probability equal to the absolute value squared of the corresponding element in the quantum state vector. The aforementioned property is known as the Born rule of quantum mechanics.  
