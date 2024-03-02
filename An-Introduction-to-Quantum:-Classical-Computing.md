@@ -11,7 +11,7 @@ Across all of these examples, it is important to note one thing: the number of s
 </p> 
 As previously noted, column vectors store the probabilities regarding the various possible classical states. For example, if we have a bit, X, and if we know that this bit has a state of zero with probability 3/4 and a state of one with probability 1/4, we could represent the bit's probability(column) vector like so: 
 <p align="center">
-<img width = "410" height = "250" src="https://github.com/RPIQuantumComputing/QuantumCircuits/assets/129686909/dac0d7d6-16f3-4deb-a197-07d25a0d1db4">
+<img width = "290" height = "210" src="https://github.com/RPIQuantumComputing/QuantumCircuits/assets/129686909/dac0d7d6-16f3-4deb-a197-07d25a0d1db4">
 </p>
 If we are flipping a penny, these column vectors would represent the probabilities that the penny is in the heads or tails state: 
 <p align="center">
