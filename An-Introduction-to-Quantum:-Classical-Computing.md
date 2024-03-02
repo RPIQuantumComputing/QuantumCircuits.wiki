@@ -15,7 +15,7 @@ As previously noted, column vectors store the probabilities regarding the variou
 </p>
 If we are flipping a penny, these column vectors would represent the probabilities that the penny is in the heads or tails state: 
 <p align="center">
-<img width = "310" height = "300" src="https://github.com/RPIQuantumComputing/QuantumCircuits/assets/129686909/b3563055-bef9-4fb2-996e-430a90bb423b">
+<img width = "310" height = "190" src="https://github.com/RPIQuantumComputing/QuantumCircuits/assets/129686909/b3563055-bef9-4fb2-996e-430a90bb423b">
 </p>
 
 ## Introduction to Deterministic Operations (Classical Information, for a single system)
