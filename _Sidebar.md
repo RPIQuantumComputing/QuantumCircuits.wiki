@@ -7,6 +7,8 @@
 ### [Matrices](https://github.com/dylansheils/QuantumCircuits/wiki/Matrices)
 ### [Multi Qubit Circuits](https://github.com/dylansheils/QuantumCircuits/wiki/Multi-Qubit-Circuits)
 ### [Classical vs Quantum Information](https://github.com/RPIQuantumCircuits/QuantumCircuits/wiki/An-Introduction-to-Quantum:-Classical-Computing)
+### [Classical vs Quantum Information](https://github.com/RPIQuantumComputing/QuantumCircuits/wiki/An-Introduction-to-Quantum:-Part
+2/15af3a0fdee7b73b947491bcdf3ea3baf1ba75f0)
 
 ## Introduction to the Mathematics of Quantum Computing
 ### [Introduction to Linear Algebra](https://github.com/dylansheils/QuantumCircuits/wiki/Introduction-to-Linear-Algebra)
