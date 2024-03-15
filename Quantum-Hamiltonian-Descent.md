@@ -31,3 +31,6 @@ The paper introduces Quantum Hamiltonian Descent (QHD) as a quantum optimization
 
 ## Conclusion
 The paper presents Quantum Hamiltonian Descent as a promising quantum optimization algorithm, offering theoretical insights and practical performance improvements for specific problem classes.
+
+
+This work is based upon this paper [here](https://arxiv.org/pdf/2303.01471.pdf)
