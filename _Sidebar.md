@@ -32,3 +32,4 @@
 ### [Generalization of DV QC Algorithms](https://github.com/dylansheils/QuantumCircuits/wiki/Continuous-Variables-generalization-of-Discrete-Variables)
 ### [Error Correction](https://github.com/dylansheils/QuantumCircuits/wiki/Error-Correction)
 ### [Grover's Algorithm](https://github.com/RPIQuantumComputing/QuantumCircuits/wiki/Grover's-Algorithm)
+### [Quantum Hamiltonian Descent](https://github.com/RPIQuantumComputing/QuantumCircuits/wiki/Quantum-Hamiltonian-Descent)
