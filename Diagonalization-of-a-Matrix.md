@@ -4,6 +4,9 @@ Matrix diagonalization is a process used in linear algebra to simplify matrices 
 
 Two square matrices, A and B, are considered similar if there exists another matrix P that can transform A into B and vice versa. This matrix P must be invertible, meaning it has an inverse that undoes its transformation. Similar matrices share important properties like rank, trace, determinant, and eigenvalues. Moreover, their eigenvalues have the same algebraic and geometric multiplicities.
 
+
+<img src="https://github.com/RPIQuantumComputing/QuantumCircuits/assets/156853143/75dc2893-7771-492f-a4c7-9b51d177fb4d" alt="Image" width="450" />
+
 Diagonalization offers significant benefits by simplifying matrix operations. Diagonal matrices, which result from diagonalization, are particularly easy to work with because operations on them usually involve simple element-wise operations. This simplicity makes computations more efficient and often allows for parallel processing, leading to faster algorithms.
 
 In solving linear systems and eigenvalue problems, diagonalization provides insights and computational advantages. It enables efficient computation of matrix exponentials, useful in solving differential equations and simulating dynamic systems. Additionally, algorithms like the power method utilize diagonalization to efficiently compute dominant eigenvalues and eigenvectors of large matrices, reducing computational complexity.
