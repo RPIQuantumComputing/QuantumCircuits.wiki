@@ -12,4 +12,4 @@ The paper includes simulations and experimental implementations to analyze the a
 
 Monte Carlo methods, particularly Markov chain Monte Carlo (MCMC) techniques, are crucial in various fields such as statistical physics, machine learning, and optimization. They provide a powerful and versatile approach for sampling from complex probability distributions, especially when explicit computations or analytical solutions are challenging or infeasible. In the context of the paper, Monte Carlo search methods play a vital role in exploring the Boltzmann distribution of classical Ising models, which have applications in understanding physical systems, training machine learning models like Boltzmann machines, and solving combinatorial optimization problems using algorithms like simulated annealing.
 
-This is based on this paper found [here](https://arxiv.org/pdf/2203.12497.pdf)
+This is based on the Quantum-enhanced Markov chain Monte Carlo paper found [here](https://arxiv.org/pdf/2203.12497.pdf)
