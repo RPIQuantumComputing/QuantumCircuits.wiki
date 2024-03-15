@@ -6,9 +6,9 @@ Linear transformations are fundamental mathematical operations used to map vecto
 
 ## Definition
 
-A linear transformation \( T \) is a function that satisfies two properties:
+A linear transformation $\( T \)$ is a function that satisfies two properties:
 
-1. **Additivity**: For any vectors \( $\mathbf{u}$ \) and \( \mathbf{v} \) in the domain of \( T \), \( T(\mathbf{u} + \mathbf{v}) = T(\mathbf{u}) + T(\mathbf{v}) \).
+1. **Additivity**: For any vectors \( $\mathbf{u}$ \) and \( $\mathbf{v}$ \) in the domain of \( T \), \( T(\mathbf{u} + \mathbf{v}) = T(\mathbf{u}) + T(\mathbf{v}) \).
 2. **Scalar Multiplication Preservation**: For any vector \( \mathbf{u} \) and scalar \( c \), \( T(c\mathbf{u}) = cT(\mathbf{u}) \).
 
 ## Implementation in Matrix Algebra
