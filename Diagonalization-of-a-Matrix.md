@@ -6,7 +6,7 @@ Two square matrices, A and B, are considered similar if there exists another mat
 
 
 <div style="overflow: hidden;">
-    <img src="https://github.com/RPIQuantumComputing/QuantumCircuits/assets/156853143/75dc2893-7771-492f-a4c7-9b51d177fb4d" alt="Cropped Image" style="width: 100%; margin-bottom: -200px;">
+    <img src="https://github.com/RPIQuantumComputing/QuantumCircuits/assets/156853143/75dc2893-7771-492f-a4c7-9b51d177fb4d" alt="Cropped Image" style="width: 100%; margin-bottom: -2000px;">
 </div>
 
 
