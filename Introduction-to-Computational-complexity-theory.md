@@ -1,5 +1,7 @@
 Computational complexity theory is a mathematical research area in which the goal is to quantify the resources required to solve computational problems. It is concerned with algorithms which are computational methods for solving problems.
 
+Imagine you have a bunch of puzzles, each with its own level of difficulty. Some puzzles are easy to solve quickly, while others might take a lot more time and effort. Computational complexity theory helps us categorize these puzzles into different groups based on their difficulty.
+
 ### Problem Classes
 
 - **P**: This class comprises decision problems that can be efficiently solved by a deterministic Turing machine in polynomial time. These problems are considered "easy" or "tractable" because they can be solved efficiently.
