@@ -8,12 +8,12 @@ Linear transformations are fundamental mathematical operations used to map vecto
 
 A linear transformation $\( T \)$ is a function that satisfies two properties:
 
-1. **Additivity**: For any vectors \( $\mathbf{u}$ \) and \( $\mathbf{v}$ \) in the domain of \( T \), \( T(\mathbf{u} + \mathbf{v}) = T(\mathbf{u}) + T(\mathbf{v}) \).
-2. **Scalar Multiplication Preservation**: For any vector \( \mathbf{u} \) and scalar \( c \), \( T(c\mathbf{u}) = cT(\mathbf{u}) \).
+1. **Additivity**: For any vectors \( $\mathbf{u}$ \) and \( $\mathbf{v}$ \) in the domain of \( T \), \( T($\mathbf{u}$ + $\mathbf{v}$) = T($\mathbf{u}$) + T($\mathbf{v}$) \).
+2. **Scalar Multiplication Preservation**: For any vector \( $\mathbf{u}$ \) and scalar \( c \), \( T(c$\mathbf{u}$) = cT($\mathbf{u}$) \).
 
 ## Implementation in Matrix Algebra
 
-Linear transformations can be represented and implemented using matrices. Let \( A \) be the matrix representation of a linear transformation \( T \), and \( \mathbf{x} \) be a vector. The action of \( T \) on \( \mathbf{x} \) can be computed as \( T(\mathbf{x}) = A\mathbf{x} \).
+Linear transformations can be represented and implemented using matrices. Let \( A \) be the matrix representation of a linear transformation \( T \), and \( $\mathbf{x}$ \) be a vector. The action of \( T \) on \( $\mathbf{x}$ \) can be computed as \( T($\mathbf{x}$) = A$\mathbf{x}$ \).
 
 ### Example
 
@@ -21,7 +21,7 @@ Consider a linear transformation \( T \) that scales a vector by a factor of 2 a
 
 \[ A = \begin{pmatrix} 0 & -2 \\ 2 & 0 \end{pmatrix} \]
 
-Applying this transformation to a vector \( \mathbf{x} = \begin{pmatrix} 1 \\ 0 \end{pmatrix} \) yields \( T(\mathbf{x}) = A\mathbf{x} = \begin{pmatrix} 0 \\ 2 \end{pmatrix} \), which corresponds to scaling by 2 and rotating 90 degrees.
+Applying this transformation to a vector \( $\mathbf{x}$ = \begin{pmatrix} 1 \\ 0 \end{pmatrix} \) yields \( T($\mathbf{x}$) = A$\mathbf{x}$ = \begin{pmatrix} 0 \\ 2 \end{pmatrix} \), which corresponds to scaling by 2 and rotating 90 degrees.
 
 ## Quantum Computing and Linear Transformations
 
