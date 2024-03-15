@@ -17,6 +17,7 @@
 ### [Complex Numbers](https://github.com/dylansheils/QuantumCircuits/wiki/Complex-Numbers)
 ### [Vector Spaces](https://github.com/dylansheils/QuantumCircuits/wiki/Vector-Spaces)
 ### [Diagonalization](https://github.com/RPIQuantumComputing/QuantumCircuits/wiki/Diagonalization-of-a-Matrix)
+### [Computation Complexity Theory](https://github.com/RPIQuantumComputing/QuantumCircuits/wiki/Introduction-to-Computational-complexity-theory)
 
 ## Ideas of Quantum Computing
 ### [What is a qubit?](https://github.com/dylansheils/QuantumCircuits/wiki/What-is-a-qubit%3F)
