@@ -5,6 +5,7 @@ The entries in quantum state vectors are complex numbers. The sum of all the vec
 <p align="center">
 <img width = "460" height = "300" src="https://github.com/RPIQuantumComputing/QuantumCircuits/assets/129686909/8145106c-154e-4566-9f76-ff2aded6d090">
 </p>
+Pictured above are quantum states within a bloch sphere representation. These representations will be expanded upon later. 
 
 
 Measuring Quantum States: 
@@ -13,6 +14,7 @@ When a quantum state is measured, a classical state is obtained. Therefore, the 
 Unitary Operations: Explicitly Differentiating between Quantum Information and Classical Information: 
 By this point, it is known that the measurement of a quantum state will depend upon the square of the absolute value of its corresponding vector entity. If discerning the probabilities for different classical states is this simple, it is not unreasonable to initially ask why these probabilities cannot be stored in a probability vector, similar to what is done in classical computing. To further differentiate between quantum information and classical information, we must delve into the world of allowable operations for quantum states. This time, rather than representing operations by stochastic matrices, like how it is done in the classical world, we will represent such operations by unitary matrices. 
 <p align="center">
+Pictured below are two unitary operations. 
 <img width = "200" height = "130" src="https://github.com/RPIQuantumComputing/QuantumCircuits/assets/129686909/9dc1b7f1-d2c8-4ef1-87be-0f024316882a">
 </p>
 
