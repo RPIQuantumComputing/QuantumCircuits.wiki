@@ -2,11 +2,11 @@ Prior to this wiki page, we expanded upon the definition of classical computing,
 
 #Review:
 The entries in quantum state vectors are complex numbers. The sum of all the vector's elements squared is equal to one. Because of this property unique to quantum information, quantum states are often represented as different vectors on what we call a quantum bloch sphere. This sphere allows us to visualize various quantum states, helping us predict what would happen if we were to rotate a quantum vector state about a particular axis through any various operation. 
-<figure>
-<p align="center">
+<figure sign = "center">
+
 <img width = "460" height = "300" src="https://github.com/RPIQuantumComputing/QuantumCircuits/assets/129686909/8145106c-154e-4566-9f76-ff2aded6d090">
 </p> 
-<figcaption>Pictured above are quantum states within a bloch sphere representation. These representations will be expanded upon later.</figcaption>
+<figcaption><em>Pictured above are quantum states within a bloch sphere representation. These representations will be expanded upon later.</em></figcaption>
 </figure>
 
 
