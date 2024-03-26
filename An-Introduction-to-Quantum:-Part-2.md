@@ -25,8 +25,10 @@ Pictured below are two unitary operations.
 <img width = "200" height = "130" src="https://github.com/RPIQuantumComputing/QuantumCircuits/assets/129686909/f8c1f464-8550-4ac2-a0b6-32cc54831674">
 </p>
 
+
 There are various types of operations that can be done on qubits: pauli operations, hadamard operations, and phase operations, 
 Some square matrix, U, is unitary if the equations mentioned below are satisfied:
+
 
 <p align="center">
 <img width = "200" height = "130" src="https://github.com/RPIQuantumComputing/QuantumCircuits/assets/129686909/520fc4a1-cf50-4e9d-8d08-0457b11c3d0a">
