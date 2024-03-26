@@ -5,9 +5,9 @@ The entries in quantum state vectors are complex numbers. The sum of all the vec
 
 <p align="center">
 <img width = "460" height = "300" src="https://github.com/RPIQuantumComputing/QuantumCircuits/assets/129686909/8145106c-154e-4566-9f76-ff2aded6d090">
+</p> 
 <em align = "center"> Pictured above are quantum states within a bloch sphere representation. These representations will be expanded upon later.
 </em>
-</p> 
 
 
 Measuring Quantum States: 
