@@ -13,10 +13,19 @@ Up until now, we have represented classical states as probabilistic and finite, 
 0000000011
 0000000100
 ⋮
+
 1111111111
 ​
 Probabilistic States
 In the prior section, we addressed the idea of probabilistic states within a singular system. Now, when attempting to understand multiple probabilistic states with multiple systems, it will be beneficial to view probabilistic states collectively(think that they all form a single system).
+
+Like in singular systems, probabilistic states of multiple systems are represented by row and column vectors. Also, the vector can be written as a linear combination of two different vectors, much like the notation seen with vectors from high school. The column vectors have indices placed in correspondence with the underlying classical state set of the system being considered.
+
+When it comes to the representation of a probabilistic state of multiple systems as a product(linear combination) of multiple vectors, one must decide on an ordering of how the product's elements are ordered.
+
+Independence
+There exists among the different probabilistic states a special type of such a state: where the systems are not dependent on one another. This is an independent system. When none of the system's classical states are dependent on one another(classical states do not depend on the classical states of individual systems within the systems), the set of multiple systems is said to be independent. We cannot measure the classical state of a hitherto unmeasured system within a set of multiple systems through a revelation in which another classical state is discovered. 
+A special type of probabilistic state of two systems is one in which the systems are independent. Intuitively speaking, two systems are independent if learning the classical state of either system has no effect on the probabilities associated with the other. That is, learning what classical state one of the systems is in provides no information at all about the classical state of the other.
 
 
 
