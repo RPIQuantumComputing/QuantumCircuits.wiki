@@ -27,6 +27,11 @@ Independence
 There exists among the different probabilistic states a special type of such a state: where the systems are not dependent on one another. This is an independent system. When none of the system's classical states are dependent on one another(classical states do not depend on the classical states of individual systems within the systems), the set of multiple systems is said to be independent. We cannot measure the classical state of a hitherto unmeasured system within a set of multiple systems through a revelation in which another classical state is discovered. 
 A special type of probabilistic state of two systems is one in which the systems are independent. Intuitively speaking, two systems are independent if learning the classical state of either system has no effect on the probabilities associated with the other. That is, learning what classical state one of the systems is in provides no information at all about the classical state of the other.
 
+The aforementioned idea, independence, can be precisely illustrated through a tensor product calculation. Within this context, a tensor product can be defined as something concrete and simple. 
+
+Measuring Proper Subsets
+Rather than measuring every system within the state of multiple systems, we may choose to measure a specific subset within the set of multiple systems. In this case, each and every system which is measured will have a specific outcome.
+
 
 
 
