@@ -18,7 +18,7 @@
 ### [Vector Spaces](https://github.com/dylansheils/QuantumCircuits/wiki/Vector-Spaces)
 ### [Diagonalization](https://github.com/RPIQuantumComputing/QuantumCircuits/wiki/Diagonalization-of-a-Matrix)
 ### [Computation Complexity Theory](https://github.com/RPIQuantumComputing/QuantumCircuits/wiki/Introduction-to-Computational-complexity-theory)
-
+### [Inner Products](https://github.com/RPIQuantumComputing/QuantumCircuits/wiki/Inner-products)
 ## Ideas of Quantum Computing
 ### [What is a qubit?](https://github.com/dylansheils/QuantumCircuits/wiki/What-is-a-qubit%3F)
 ### [What is entanglement?](https://github.com/dylansheils/QuantumCircuits/wiki/What-is-entangelement%3F)
@@ -27,6 +27,7 @@
 ### [Closed Timelike Curves](https://github.com/dylansheils/QuantumCircuits/wiki/Quantum-Computational-Simulation-of-Closed-Timelike-Curves)
 
 ## Algorithms in Quantum Computing
+
 ### [Shor's Algorithm](https://github.com/dylansheils/QuantumCircuits/wiki/Shor's-Algorithm)
 ### [QAOA](https://github.com/dylansheils/QuantumCircuits/wiki/Quantum-Approximate-Optimization-Algorithm)
 ### [Generalization of DV QC Algorithms](https://github.com/dylansheils/QuantumCircuits/wiki/Continuous-Variables-generalization-of-Discrete-Variables)
