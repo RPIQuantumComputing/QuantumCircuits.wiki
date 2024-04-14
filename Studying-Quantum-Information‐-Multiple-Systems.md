@@ -32,6 +32,10 @@ The aforementioned idea, independence, can be precisely illustrated through a te
 Measuring Proper Subsets
 Rather than measuring every system within the state of multiple systems, we may choose to measure a specific subset within the set of multiple systems. In this case, each and every system which is measured will have a specific outcome.
 
+There are multiple ways in which we can measure systems such that different results will yield. We can go from the beginning, the end, or we can take a subset of the whole system. Regarding column or row vectors, we can choose states of systems in which the vectors are linearly independent. By the same token, we can choose subsets whose row space is a subspace of a particular dimension. Additionally, we can choose the null space, row space, or column space of a particular matrix as our choice of measurement.
+
+
+
 
 
 
