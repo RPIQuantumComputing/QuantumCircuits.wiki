@@ -8,9 +8,18 @@ For instance, an eavesdropper attempting to listen to the communication between 
 
 Alice then sends these qubits to Bob through the communication channel. Upon receiving the qubits, Bob randomly chooses a basis for each qubit to measure it. After the measurement, Alice and Bob publicly communicate which bases they used for each qubit, but not the values themselves. Alice and Bob discard the bits for which they used different bases, and the remaining bits form their shared secret key. To detect eavesdropping, Alice and Bob compare a subset of their key bits (for instance, 10% of their key). If the error rate is too high, it indicates the presence of an eavesdropper, and they discard the keys and repeat the protocol.
 
-The image below illustrates the transmission of an 8-bit key between Alice and Bob.
-![image](https://github.com/RPIQuantumComputing/QuantumCircuits/assets/70922527/bb72428c-e3f7-49dc-a913-4e6aec90302f)
+The security of the BB84 protocol relies on the principles of quantum mechanics, particularly the properties of single photons and the no-cloning theorem, which states that it is impossible to create an exact copy of an unknown quantum state.
 
-A common use-case of the BB84 protocol could be secure communication between two parties over a fiber-optic network. In this scenario, Alice could be a remote server, and Bob could be a user's device. They aim to establish a secure channel for transmitting sensitive data, such as financial transactions or personal information.
+**Applications**: The BB84 protocol has applications in various fields where secure communication is crucial. Apart from its original intent of secure communication in telecommunications, BB84 finds applications in fields such as:
 
-Alice and Bob would implement the BB84 protocol to exchange a shared secret key. The qubits would be encoded using the properties of photons, and the communication would occur over the fiber-optic network. By following the steps of the BB84 protocol, Alice and Bob can establish a secure key even if an eavesdropper (Eve) attempts to intercept the qubits. This shared key can then be used for symmetric encryption of their communication, ensuring confidentiality.
+1. Quantum Cryptography: BB84 forms the basis for quantum cryptography protocols, providing a secure means of exchanging cryptographic keys.
+
+2. Quantum Networks: BB84 facilitates the establishment of secure communication channels in quantum networks, enabling secure transmission of data between quantum nodes.
+
+3. Quantum Computing: BB84 is relevant in the field of quantum computing, where secure communication between quantum computers or between a classical computer and a quantum computer is essential.
+
+4. Government and Military Communications: Governments and military organizations employ BB84 for secure communication to protect sensitive information from eavesdropping and interception.
+
+5. Finance and Banking: BB84 is used in financial transactions and banking systems to ensure the confidentiality and integrity of transactions and customer data.
+
+Overall, the BB84 protocol serves as a cornerstone for secure communication in the quantum era, offering a robust solution to the challenges posed by eavesdropping and interception in traditional communication systems.
