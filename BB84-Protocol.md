@@ -8,6 +8,9 @@ For instance, an eavesdropper attempting to listen to the communication between 
 
 Alice then sends these qubits to Bob through the communication channel. Upon receiving the qubits, Bob randomly chooses a basis for each qubit to measure it. After the measurement, Alice and Bob publicly communicate which bases they used for each qubit, but not the values themselves. Alice and Bob discard the bits for which they used different bases, and the remaining bits form their shared secret key. To detect eavesdropping, Alice and Bob compare a subset of their key bits (for instance, 10% of their key). If the error rate is too high, it indicates the presence of an eavesdropper, and they discard the keys and repeat the protocol.
 
+Image below illustrates the transmission of an 8-bit key between Alice and Bob:
+![image](https://github.com/RPIQuantumComputing/QuantumCircuits/assets/70922527/bb72428c-e3f7-49dc-a913-4e6aec90302f)
+
 The security of the BB84 protocol relies on the principles of quantum mechanics, particularly the properties of single photons and the no-cloning theorem, which states that it is impossible to create an exact copy of an unknown quantum state.
 
 **Applications**: The BB84 protocol has applications in various fields where secure communication is crucial. Apart from its original intent of secure communication in telecommunications, BB84 finds applications in fields such as:
