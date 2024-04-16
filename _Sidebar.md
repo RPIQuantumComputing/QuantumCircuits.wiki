@@ -37,3 +37,4 @@
 ### [Quantum Hamiltonian Descent](https://github.com/RPIQuantumComputing/QuantumCircuits/wiki/Quantum-Hamiltonian-Descent)
 ### [Quantum Phase Estimation](https://github.com/RPIQuantumComputing/QuantumCircuits/wiki/Quantum-Phase-Estimation)
 ### [Fast Fourier Transform](https://github.com/RPIQuantumComputing/QuantumCircuits/wiki/Fast-Fourier-Transform-(FFT))
+### [Testing-Hamiltonian-Symmetry](https://github.com/RPIQuantumComputing/QuantumCircuits/wiki/Quantum-Algorithms-for-Testing-Hamiltonian-Symmetry)
