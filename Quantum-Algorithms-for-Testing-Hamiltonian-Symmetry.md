@@ -9,7 +9,7 @@ Quantum computing's ability to simulate quantum systems efficiently makes it an 
 The authors introduce two quantum algorithms:
 
 1. **Efficiently Realizable Unitary Evolution**: This algorithm efficiently tests Hamiltonian symmetry based on unitary evolution.
-
+2. **Variational Approach Algorithm**: Another algorithm uses a variational approach for testing Hamiltonian symmetry.
 ## Efficiently Realizable Unitary Evolution Algorithm
 
 ### Description
