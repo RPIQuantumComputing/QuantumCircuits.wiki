@@ -3,7 +3,7 @@ Both classical and quantum information processing rely on the analysis of multip
 As previously stated, the most intuitive way to consider multiple systems is to view multiple systems as a collection of singular systems. In this way, we can study each individual system, the state that it is in, and how the state of each individual system within the multiple-system set affects the states of other systems within the medium. 
 
 <p align="center">
-<img width = "200" height = "200" src="https://github.com/RPIQuantumComputing/QuantumCircuits/assets/129686909/65fae308-2451-402a-be59-ec95c2fb5db3">
+<img width = "400" height = "250" src="https://github.com/RPIQuantumComputing/QuantumCircuits/assets/129686909/65fae308-2451-402a-be59-ec95c2fb5db3">
 </p>
 
 Much of the time, there is a high degree of correlation when analyzing multiple systems. Within multiple systems, when a singular system's state is measured, it will possibly affect the other systems' states, provided these other systems are in the set of multiple systems being analyzed. 
