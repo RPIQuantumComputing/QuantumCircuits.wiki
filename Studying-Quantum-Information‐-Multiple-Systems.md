@@ -35,7 +35,7 @@ Rather than measuring every system within the state of multiple systems, we may 
 There are multiple ways in which we can measure systems such that different results will yield. We can go from the beginning, the end, or we can take a subset of the whole system. Regarding column or row vectors, we can choose states of systems in which the vectors are linearly independent. By the same token, we can choose subsets whose row space is a subspace of a particular dimension. Additionally, we can choose the null space, row space, or column space of a particular matrix as our choice of measurement.
 
 <p align="center">
-<img width = "200" height = "200" src="https://github.com/RPIQuantumComputing/QuantumCircuits/assets/129686909/73567637-bc0c-4339-b5cd-dbadff66adf0">
+<img width = "500" height = "350" src="https://github.com/RPIQuantumComputing/QuantumCircuits/assets/129686909/73567637-bc0c-4339-b5cd-dbadff66adf0">
 </p>
 
 It is also possible for us to take multiple systems, independently performing operations on each individual system. As an example, let us consider two systems, A and B. We can perform a certain independent operation on system A. By the same token, we can also perform another independent operation on System B. Two matrices, matrix F and matrix G will map the independent operations done on A and B, respectively. Thus, the rows and columns in both F and G will correspond to the classical state sets of the systems A and B, respectively. To discern the matrix that represents both of the operations acted on a compound system whose constituents are both A and B, we will have to introduce the idea of tensor products. 
